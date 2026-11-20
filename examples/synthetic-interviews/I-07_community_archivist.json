@@ -1,0 +1,702 @@
+{
+ "note": "Synthetic interview generated for software testing. Fictional speakers and content, not research data.",
+ "language": "en",
+ "segments": [
+  {
+   "start": 1.0,
+   "end": 11.54,
+   "text": " Okay, um, hi there. Thank you for coming in today. Before we get started, I just want to do the usual bit, uh, just a",
+   "speaker": "SPEAKER_00"
+  },
+  {
+   "start": 11.71,
+   "end": 22.32,
+   "text": " quick reminder that this is being recorded for the research project on Lakota linguistic patterns. You've already signed the consent form, but is it okay",
+   "speaker": "SPEAKER_00"
+  },
+  {
+   "start": 22.52,
+   "end": 25.87,
+   "text": " if we proceed with the recording now?",
+   "speaker": "SPEAKER_00"
+  },
+  {
+   "start": 27.22,
+   "end": 30.26,
+   "text": " Yeah, no, that's fine. I'm ready.",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 31.43,
+   "end": 42.24,
+   "text": " Great. So, um, to start off, could you tell me a little bit about what you do? You mentioned you work with a community language",
+   "speaker": "SPEAKER_00"
+  },
+  {
+   "start": 42.39,
+   "end": 42.92,
+   "text": " archive?",
+   "speaker": "SPEAKER_00"
+  },
+  {
+   "start": 43.32,
+   "end": 53.98,
+   "text": " Right, um, yeah. So, I'm one of the transcribers. My main job, well, most of my time is spent, uh, listening to these old analog",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 54.28,
+   "end": 65.18,
+   "text": " tapes. They're, you know, they're recordings from maybe the sixties or seventies. They're really important, but they're... they're hard to work with. Lots of hiss,",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 65.23,
+   "end": 75.88,
+   "text": " lots of static. I'm basically taking what the elders are saying and, uh, turning it into text so it can be, well, so it's searchable",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 76.0,
+   "end": 78.23,
+   "text": " in our digital database.",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 78.88,
+   "end": 89.59,
+   "text": " That sounds like a massive task. When you're listening to these elders, is it... is it straightforward, or is it difficult to capture exactly what",
+   "speaker": "SPEAKER_00"
+  },
+  {
+   "start": 89.65,
+   "end": 90.8,
+   "text": " they're saying?",
+   "speaker": "SPEAKER_00"
+  },
+  {
+   "start": 91.57,
+   "end": 102.14,
+   "text": " Oh, it's not straightforward at all. Mm-hmm. I mean, the dialect can be different from what I grew up with. And they speak so fast",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 102.38,
+   "end": 113.34,
+   "text": " sometimes, or they use these, um, specific ways of phrasing things that aren't in the modern textbooks. So, it's not just about hearing the words,",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 113.53,
+   "end": 124.14,
+   "text": " it's about, you know, understanding the nuance. Sometimes I have to, uh, stop the tape and just... listen to the same three seconds over and",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 124.36,
+   "end": 127.86,
+   "text": " over again to catch a single syllable.",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 128.81,
+   "end": 139.54,
+   "text": " Right. And when you do catch that syllable, how do you decide how to write it down? Do you follow a specific set of rules?",
+   "speaker": "SPEAKER_00"
+  },
+  {
+   "start": 140.09,
+   "end": 150.64,
+   "text": " That's where the real trouble starts, actually. Um, our archive, we had these big debates about which orthography to use. You know, the spelling system.",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 150.92,
+   "end": 161.84,
+   "text": " There isn't just one way everyone agrees on. We eventually settled on the standard Lakota orthography—the one with the diacritics, like the hooks under the",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 161.94,
+   "end": 172.52,
+   "text": " letters and the accents—but, uh, it wasn't easy. There was a lot of pushback from some of the older folks who learned it differently, and",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 172.82,
+   "end": 176.18,
+   "text": " even from some of the younger linguists.",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 176.75,
+   "end": 181.26,
+   "text": " What were the main points of contention in those debates?",
+   "speaker": "SPEAKER_00"
+  },
+  {
+   "start": 182.58,
+   "end": 193.26,
+   "text": " Well, it's mostly about, um, how to represent the sounds that don't exist in English. Like the glottal stops or the different types of 'ȟ'",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 193.4,
+   "end": 204.04,
+   "text": " sounds. Some people wanted a system that was easier to type on a regular keyboard, you know, without all the special characters. But then you",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 204.1,
+   "end": 214.66,
+   "text": " lose the precision. If you don't have the proper marks, the word might mean something completely different. It's like, if you change one little mark,",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 214.83,
+   "end": 217.04,
+   "text": " the whole meaning shifts.",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 217.88,
+   "end": 225.51,
+   "text": " Mm-hmm. So, how does the archive handle those variations now? Do you just stick to one rigid rule?",
+   "speaker": "SPEAKER_00"
+  },
+  {
+   "start": 226.95,
+   "end": 237.7,
+   "text": " Not exactly. Because, you see, if we only use one spelling, we might actually make the archive harder to use. We've decided to, uh, well,",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 237.75,
+   "end": 248.5,
+   "text": " we record several different spellings for the same word in the catalogue. It's like a... a cross-reference system. If a student is looking for a",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 248.7,
+   "end": 259.68,
+   "text": " word but they spell it the way their grandmother taught them, instead of the way the textbook says, we want them to actually find it.",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 260.74,
+   "end": 264.65,
+   "text": " That sounds like a very practical approach to accessibility.",
+   "speaker": "SPEAKER_00"
+  },
+  {
+   "start": 265.62,
+   "end": 276.25,
+   "text": " It is, but it's a lot of work. It's, um, it's double or even triple the data entry. But it's necessary. For example, if I'm",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 276.54,
+   "end": 287.35,
+   "text": " transcribing a phrase, and I hear a word that could be spelled two ways depending on the tradition, I'll put both in the metadata. It's",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 287.52,
+   "end": 296.1,
+   "text": " about making sure the language stays alive and accessible, rather than just, you know, forcing it into one narrow box.",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 296.97,
+   "end": 304.22,
+   "text": " Can you give me an example of a word where this kind of variation is particularly common?",
+   "speaker": "SPEAKER_00"
+  },
+  {
+   "start": 305.35,
+   "end": 315.9,
+   "text": " Oh, man. There are so many. But, uh, one of the most famous ones—and it shows up everywhere—is the term for the Great Spirit, Wakȟáŋ",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 316.19,
+   "end": 326.71,
+   "text": " Tȟáŋka. In our archive documents, I've seen that term spelled at least four different ways. Sometimes people omit the accent marks, or they use 'k'",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 327.01,
+   "end": 337.99,
+   "text": " instead of 'kh', or they mess up the 'ȟ' and just use an 'h'. Sometimes it's written as Wakhan Tanka, or Wakáŋ Tȟáŋka, or even...",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 338.14,
+   "end": 341.89,
+   "text": " well, variations that look nothing like the standard.",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 342.78,
+   "end": 350.14,
+   "text": " Four different ways for such a central term? That must make searching the database quite a challenge.",
+   "speaker": "SPEAKER_00"
+  },
+  {
+   "start": 350.94,
+   "end": 361.64,
+   "text": " Exactly! If you just type in the standard spelling, you might miss half the recordings. So, we have to, um, we have to link them",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 361.83,
+   "end": 372.36,
+   "text": " all together in the backend. It's a bit of a headache, honestly. You're constantly dealing with these... these linguistic ghosts, where the word is there,",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 372.51,
+   "end": 376.37,
+   "text": " but it's wearing a different outfit, so to speak.",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 377.14,
+   "end": 387.87,
+   "text": " That's a great way to put it. Now, I wanted to ask about technology. Have you used any, uh, automated tools for this? Like speech-to-text?",
+   "speaker": "SPEAKER_00"
+  },
+  {
+   "start": 388.28,
+   "end": 398.86,
+   "text": " We've tried. We've experimented with some of the newer speech-recognition software. And, uh, honestly? It's a disaster. It's... it's really not ready for Lakota.",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 399.79,
+   "end": 402.31,
+   "text": " A disaster? In what way?",
+   "speaker": "SPEAKER_00"
+  },
+  {
+   "start": 402.79,
+   "end": 413.54,
+   "text": " It just... it doesn't understand the phonemes. The software is trained on English, so it's always trying to force Lakota sounds into English words. It's",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 413.69,
+   "end": 424.33,
+   "text": " incredibly frustrating. I'll be listening to a recording, and the software will spit out something that is just... well, it's gibberish. It completely mishears the",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 424.44,
+   "end": 435.12,
+   "text": " Lakota words. It might hear a 'ȟ' and just turn it into a soft 'h' or an 's', or it'll completely ignore the glottal stop.",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 435.18,
+   "end": 442.29,
+   "text": " It's like trying to teach a dog to speak French. It's just not built for it.",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 442.84,
+   "end": 448.36,
+   "text": " So, the software is essentially making incorrect assumptions based on English patterns?",
+   "speaker": "SPEAKER_00"
+  },
+  {
+   "start": 449.15,
+   "end": 460.14,
+   "text": " Yeah, precisely. It's biased toward the dominant language. And when it gets a word wrong, it's not just a typo; it's a complete loss of",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 460.41,
+   "end": 470.95,
+   "text": " meaning. You can't just 'auto-correct' a language that's being fundamentally misunderstood by the algorithm. It's actually making my job harder sometimes because I have to",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 471.14,
+   "end": 475.99,
+   "text": " spend so much time, um, un-learning the mistakes the machine made.",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 476.68,
+   "end": 487.48,
+   "text": " That sounds exhausting. Moving away from the technical side for a moment, I'm curious about the policy side. Who decides what actually gets archived? Is",
+   "speaker": "SPEAKER_00"
+  },
+  {
+   "start": 487.58,
+   "end": 489.93,
+   "text": " there a committee or something?",
+   "speaker": "SPEAKER_00"
+  },
+  {
+   "start": 490.75,
+   "end": 501.46,
+   "text": " It's a very sensitive topic. Um, it's not just a matter of 'if we have the tape, we archive it.' There's a lot of discussion",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 501.65,
+   "end": 512.5,
+   "text": " about what gets archived publicly and what stays... well, what stays restricted. There's a council of elders and some community leaders who help guide that.",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 512.69,
+   "end": 523.56,
+   "text": " We have to be very careful. There's a distinction between, you know, general stories, historical accounts, and things that are meant to be, uh, private",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 523.83,
+   "end": 526.34,
+   "text": " to certain families or groups.",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 526.9,
+   "end": 532.9,
+   "text": " So there's a layer of cultural protocols involved in the digital archiving process?",
+   "speaker": "SPEAKER_00"
+  },
+  {
+   "start": 533.96,
+   "end": 544.72,
+   "text": " Absolutely. It's not just about data management; it's about respect. We have to ask, 'Should this be available to everyone in the world with a",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 544.78,
+   "end": 555.49,
+   "text": " click of a button?' Sometimes the answer is no. Even if it's a beautiful recording, or a very important piece of history, if it was",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 555.71,
+   "end": 566.45,
+   "text": " recorded in a certain context, we have to honor that. It's a constant balancing act between the desire to preserve everything for future generations and",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 566.73,
+   "end": 572.15,
+   "text": " the responsibility to protect the privacy and the sanctity of the culture.",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 573.46,
+   "end": 582.87,
+   "text": " It sounds like your role is as much about being a guardian of the language as it is about being a transcriber.",
+   "speaker": "SPEAKER_00"
+  },
+  {
+   "start": 583.71,
+   "end": 594.58,
+   "text": " I think that's a fair way to look at it. It's not just typing. It's, um, it's about making sure we're doing it right. If",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 594.72,
+   "end": 605.62,
+   "text": " we mess up the spelling, or if we put something public that should have stayed private, we're not really helping. We're just... we're just making",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 605.71,
+   "end": 614.95,
+   "text": " a mess of things. We want the archive to be a source of pride, not a source of confusion or disrespect.",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 615.94,
+   "end": 626.9,
+   "text": " That makes a lot of sense. When you're working on these tapes, do you ever feel a personal connection to the people you're transcribing? Even",
+   "speaker": "SPEAKER_00"
+  },
+  {
+   "start": 627.06,
+   "end": 629.73,
+   "text": " if you never met them?",
+   "speaker": "SPEAKER_00"
+  },
+  {
+   "start": 630.34,
+   "end": 640.96,
+   "text": " Oh, all the time. It's... it's actually quite emotional sometimes. You hear their voices, you hear their laughter, or the way they pause when they're",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 641.07,
+   "end": 651.63,
+   "text": " thinking. You start to feel like you know them. You're listening to their life, their way of seeing the world. And when I'm struggling with",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 651.76,
+   "end": 662.73,
+   "text": " a word, or trying to figure out the right spelling, I feel this... this pressure. Like I owe it to them to get it right.",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 662.82,
+   "end": 672.16,
+   "text": " I don't want their words to be lost or distorted because I was lazy or because I didn't understand the nuance.",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 673.28,
+   "end": 677.46,
+   "text": " It sounds like a very heavy responsibility to carry.",
+   "speaker": "SPEAKER_00"
+  },
+  {
+   "start": 678.31,
+   "end": 689.05,
+   "text": " It can be. But it's also... it's a privilege. To be able to sit with these voices, even if it's just through a pair of",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 689.32,
+   "end": 700.15,
+   "text": " headphones, is something I don't take for granted. It's like, um, it's like being a bridge between the past and the future. If we do",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 700.45,
+   "end": 707.52,
+   "text": " our jobs well, these voices will still be heard by people a hundred years from now.",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 708.45,
+   "end": 717.65,
+   "text": " That's a beautiful perspective. Um, thinking back to the orthography debates, did those discussions change how you personally approach your work?",
+   "speaker": "SPEAKER_00"
+  },
+  {
+   "start": 718.91,
+   "end": 729.45,
+   "text": " Definitely. It made me much more... uh, more aware of the politics of language. I realized that even something as small as a diacritic mark",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 729.74,
+   "end": 740.59,
+   "text": " isn't just a technical detail. It's a statement about identity and about how we choose to represent ourselves. It made me much more careful, and",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 740.74,
+   "end": 751.41,
+   "text": " honestly, much more curious. I find myself looking up the history of certain spellings or asking the elders about how they used to write things",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 751.62,
+   "end": 756.18,
+   "text": " down. It's made me a better listener, in a way.",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 756.84,
+   "end": 766.56,
+   "text": " Does that curiosity extend to the way you handle the transcription of the more... difficult sounds? The ones the software struggles with?",
+   "speaker": "SPEAKER_00"
+  },
+  {
+   "start": 767.14,
+   "end": 777.71,
+   "text": " Yes, very much so. I've become almost obsessed with the phonetics. I'll listen to a sound, and if I'm not sure if it's a 'ȟ'",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 777.84,
+   "end": 788.45,
+   "text": " or an 'h', I won't just guess. I'll, um, I'll look for patterns in the rest of the recording. I'll see how that speaker uses",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 788.52,
+   "end": 799.37,
+   "text": " that particular sound in other words. It's like being a detective. You're looking for clues in the audio to reconstruct the linguistic reality of the",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 799.6,
+   "end": 800.47,
+   "text": " speaker.",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 801.39,
+   "end": 812.1,
+   "text": " A linguistic detective. I like that. And when you find a word that has multiple spellings, as you mentioned earlier, how do you decide which",
+   "speaker": "SPEAKER_00"
+  },
+  {
+   "start": 812.31,
+   "end": 817.06,
+   "text": " one to use as the 'primary' one in the database?",
+   "speaker": "SPEAKER_00"
+  },
+  {
+   "start": 817.79,
+   "end": 828.38,
+   "text": " That's a tough one. Usually, we try to go with the most 'standard' version, the one that follows the modern orthography we've agreed upon. But,",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 828.67,
+   "end": 839.45,
+   "text": " uh, we always make sure the others are in the tags. It's about having a clear path for the user, but also providing all the",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 839.69,
+   "end": 850.49,
+   "text": " alternative routes. It's like a map. You want a main highway, but you also want to show the side roads in case someone knows them",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 850.67,
+   "end": 851.22,
+   "text": " better.",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 851.93,
+   "end": 859.19,
+   "text": " Right. So the main entry is the standard, but the metadata provides the historical or dialectal context.",
+   "speaker": "SPEAKER_00"
+  },
+  {
+   "start": 860.33,
+   "end": 870.95,
+   "text": " Exactly. It's the best of both worlds. It keeps the database organized, but it doesn't erase the diversity of the language. And that's really important,",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 871.18,
+   "end": 880.07,
+   "text": " you know? Because Lakota isn't just one thing. It's a living, breathing, changing thing, and the archive needs to reflect that.",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 881.38,
+   "end": 887.1,
+   "text": " I can see how that would be essential for a truly representative archive.",
+   "speaker": "SPEAKER_00"
+  },
+  {
+   "start": 887.75,
+   "end": 898.42,
+   "text": " It is. If we just wanted a clean, tidy database, we could just use a computer and call it a day. But we don't want",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 898.62,
+   "end": 905.44,
+   "text": " a tidy database; we want a *true* one. And truth in language is... well, it's complicated.",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 906.54,
+   "end": 917.46,
+   "text": " It certainly sounds that way. Um, I have a follow-up about the public access part. You mentioned that some things are restricted. How do you",
+   "speaker": "SPEAKER_00"
+  },
+  {
+   "start": 917.68,
+   "end": 923.23,
+   "text": " handle requests from researchers who might want access to those restricted recordings?",
+   "speaker": "SPEAKER_00"
+  },
+  {
+   "start": 923.78,
+   "end": 934.66,
+   "text": " It's a formal process. They can't just email us and ask for a file. They have to, um, they have to submit a proposal and",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 934.72,
+   "end": 945.74,
+   "text": " explain why they need it. And then that proposal goes to the council. We look at it from several angles: Is the research ethical? Does",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 946.03,
+   "end": 956.78,
+   "text": " it respect the community? And, uh, most importantly, is there a way to do this research without compromising the privacy of the people involved? It's",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 956.87,
+   "end": 962.97,
+   "text": " a lot of scrutiny, but it's necessary to maintain the trust of the community.",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 963.91,
+   "end": 966.65,
+   "text": " And if the council says no?",
+   "speaker": "SPEAKER_00"
+  },
+  {
+   "start": 967.53,
+   "end": 978.42,
+   "text": " Then it's no. There's no arguing with it. And that's okay. We have to accept that some knowledge is not meant for everyone. There's a",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 978.64,
+   "end": 989.58,
+   "text": " kind of... um, a sacredness to certain things, even in how they are recorded. If we violate that, we lose the trust of the very",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 989.78,
+   "end": 996.06,
+   "text": " people we're trying to serve. And without that trust, the whole archive becomes meaningless.",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 997.04,
+   "end": 1002.14,
+   "text": " It sounds like trust is the foundation of everything you do.",
+   "speaker": "SPEAKER_00"
+  },
+  {
+   "start": 1002.73,
+   "end": 1012.21,
+   "text": " It really is. Without trust, you're just transcribing sounds. With trust, you're preserving a culture. There's a huge difference between the two.",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 1013.24,
+   "end": 1019.49,
+   "text": " Well, thank you so much for sharing this with me. It's been incredibly insightful.",
+   "speaker": "SPEAKER_00"
+  },
+  {
+   "start": 1020.52,
+   "end": 1023.99,
+   "text": " No, thank you. I'm glad I could help.",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 1024.63,
+   "end": 1031.76,
+   "text": " That's all for today. We'll be in touch if we have any more questions. Thanks again.",
+   "speaker": "SPEAKER_00"
+  }
+ ]
+}

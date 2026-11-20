@@ -1,0 +1,624 @@
+{
+ "note": "Synthetic interview generated for software testing. Fictional speakers and content, not research data.",
+ "language": "en",
+ "segments": [
+  {
+   "start": 1.0,
+   "end": 11.9,
+   "text": " Okay, uh, good morning. Can you just, um, before we start, just confirm that you're okay with being recorded for this research project? We're looking",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 12.0,
+   "end": 19.24,
+   "text": " at how people use and learn Lakota vocabulary and, uh, the different ways it's written down.",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 20.06,
+   "end": 27.33,
+   "text": " Yeah, hi. Yes, I'm fine with that. I know the drill. It's for the linguistic study, right?",
+   "speaker": "SPEAKER_00"
+  },
+  {
+   "start": 28.37,
+   "end": 38.44,
+   "text": " That's right. Thank you. So, to start off, could you tell me a little bit about your role? You mentioned you teach Lakota?",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 39.16,
+   "end": 50.12,
+   "text": " Right, well, I teach at the high school, um, in the local district. It's a language revitalization program, so I have students from, you know,",
+   "speaker": "SPEAKER_00"
+  },
+  {
+   "start": 50.17,
+   "end": 61.17,
+   "text": " different levels. Some are, uh, they're starting from scratch, and others, well, they grew up hearing it at home but they can't, um, they can't",
+   "speaker": "SPEAKER_00"
+  },
+  {
+   "start": 61.4,
+   "end": 63.83,
+   "text": " read or write it yet.",
+   "speaker": "SPEAKER_00"
+  },
+  {
+   "start": 64.91,
+   "end": 65.89,
+   "text": " Mm-hmm.",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 67.13,
+   "end": 76.29,
+   "text": " So it's a bit of a mix. We work on everything from basic nouns to, you know, more complex sentence structures.",
+   "speaker": "SPEAKER_00"
+  },
+  {
+   "start": 77.18,
+   "end": 87.75,
+   "text": " And when it comes to the written part of the language, what kind of... I mean, what systems are you actually using in the classroom?",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 88.94,
+   "end": 99.51,
+   "text": " Oh, man. That's the big question, isn't it? It's complicated. We primarily try to teach the, uh, the standard orthography. You know, the one with",
+   "speaker": "SPEAKER_00"
+  },
+  {
+   "start": 99.78,
+   "end": 108.43,
+   "text": " the diacritics. The ones like the ȟ, the ǧ, the č, and the ŋ. That's what the new textbooks use.",
+   "speaker": "SPEAKER_00"
+  },
+  {
+   "start": 109.5,
+   "end": 110.41,
+   "text": " Right.",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 111.1,
+   "end": 121.81,
+   "text": " But, um, I have students who come in and they've seen the older stuff. Like the Buechel style. My, uh, my grandfather, he used to",
+   "speaker": "SPEAKER_00"
+  },
+  {
+   "start": 121.9,
+   "end": 132.46,
+   "text": " write things out using that older system, where you don't see those specific marks as much, or they use different ways to represent the sounds.",
+   "speaker": "SPEAKER_00"
+  },
+  {
+   "start": 132.57,
+   "end": 137.05,
+   "text": " It's... it's a bit of a headache for the kids.",
+   "speaker": "SPEAKER_00"
+  },
+  {
+   "start": 137.91,
+   "end": 142.18,
+   "text": " So they're seeing different versions of the same words?",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 142.85,
+   "end": 153.59,
+   "text": " Exactly. And it's not just the old books. Even on, um, on websites or social media, you'll see people just... they just leave the marks",
+   "speaker": "SPEAKER_00"
+  },
+  {
+   "start": 153.86,
+   "end": 164.66,
+   "text": " off. They'll write 'ska' instead of 'ská' or they won't use the ȟ. It's just, you know, easier for typing on a phone. So a",
+   "speaker": "SPEAKER_00"
+  },
+  {
+   "start": 164.73,
+   "end": 175.46,
+   "text": " student might see 'sápa' in a textbook, but then see 'sapa' on a sign in town, and they're like, 'Wait, is that the same word?'",
+   "speaker": "SPEAKER_00"
+  },
+  {
+   "start": 176.91,
+   "end": 180.27,
+   "text": " How does that affect their learning process?",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 180.95,
+   "end": 191.78,
+   "text": " It can be, um, it can be really discouraging. They start to doubt if they're actually spelling it 'right.' They think, 'If everyone is writing",
+   "speaker": "SPEAKER_00"
+  },
+  {
+   "start": 191.88,
+   "end": 202.28,
+   "text": " it differently, why am I struggling to learn these marks?' It creates this, uh, this sense of confusion about what the 'correct' way is.",
+   "speaker": "SPEAKER_00"
+  },
+  {
+   "start": 203.4,
+   "end": 211.8,
+   "text": " Do you find that the marks themselves, like the ȟ or the ŋ, are difficult for them to grasp?",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 212.84,
+   "end": 223.43,
+   "text": " The marks are actually... they're actually quite helpful for pronunciation once they get it. Like, if they see the ŋ, they know it's that nasal",
+   "speaker": "SPEAKER_00"
+  },
+  {
+   "start": 223.66,
+   "end": 234.62,
+   "text": " sound. But, um, the physical act of typing them? That's a barrier. If they're on a smartphone, they have to hold down the letter to",
+   "speaker": "SPEAKER_00"
+  },
+  {
+   "start": 234.88,
+   "end": 238.86,
+   "text": " find the ȟ or the ǧ. It's not intuitive.",
+   "speaker": "SPEAKER_00"
+  },
+  {
+   "start": 240.23,
+   "end": 247.42,
+   "text": " I see. Let's talk about specific vocabulary then. You mentioned teaching colors. How do you approach that?",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 248.41,
+   "end": 259.34,
+   "text": " We start with the basics. The primary colors. We do sápa for black, and lúta for red. Those are usually the first ones they pick",
+   "speaker": "SPEAKER_00"
+  },
+  {
+   "start": 259.52,
+   "end": 261.89,
+   "text": " up because, well, they're short.",
+   "speaker": "SPEAKER_00"
+  },
+  {
+   "start": 262.55,
+   "end": 263.22,
+   "text": " Mm-hmm.",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 264.0,
+   "end": 274.92,
+   "text": " Then we move to zí for yellow, and ská for white. And then, um, tȟó. That one's a bit trickier because it can mean blue",
+   "speaker": "SPEAKER_00"
+  },
+  {
+   "start": 275.17,
+   "end": 285.93,
+   "text": " or it can mean green, depending on the context or how the person is thinking about it. It's not as... it's not as strictly separated",
+   "speaker": "SPEAKER_00"
+  },
+  {
+   "start": 286.06,
+   "end": 287.84,
+   "text": " as in English.",
+   "speaker": "SPEAKER_00"
+  },
+  {
+   "start": 288.47,
+   "end": 292.78,
+   "text": " Does the spelling of those color words cause much trouble?",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 293.67,
+   "end": 304.22,
+   "text": " Oh, definitely. Especially tȟó. Because of that ȟ. If they forget the mark, they might pronounce it wrong, and then it just sounds like... well,",
+   "speaker": "SPEAKER_00"
+  },
+  {
+   "start": 304.32,
+   "end": 315.31,
+   "text": " it doesn't sound like the color. They'll write 'tho' and it's just, you know, it's not quite right. Or with ská, they forget the accent",
+   "speaker": "SPEAKER_00"
+  },
+  {
+   "start": 315.5,
+   "end": 320.68,
+   "text": " on the á and they don't get that long vowel sound.",
+   "speaker": "SPEAKER_00"
+  },
+  {
+   "start": 321.21,
+   "end": 326.76,
+   "text": " So the pronunciation is tied directly to the marks in their minds?",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 327.42,
+   "end": 338.3,
+   "text": " Yes, exactly. If they see the mark, they know how to say it. If they don't, they're just guessing based on English rules, which, um,",
+   "speaker": "SPEAKER_00"
+  },
+  {
+   "start": 338.51,
+   "end": 343.64,
+   "text": " which is a big mistake. English rules don't apply here at all.",
+   "speaker": "SPEAKER_00"
+  },
+  {
+   "start": 344.49,
+   "end": 349.22,
+   "text": " What about the four directions? That's another fundamental concept, right?",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 350.2,
+   "end": 360.82,
+   "text": " Yes, it's essential. We teach the directions as part of our... our spatial awareness lessons. We use wiyóȟpeyata for west, wazíyata for north, wiyóȟiyaŋpata for",
+   "speaker": "SPEAKER_00"
+  },
+  {
+   "start": 360.96,
+   "end": 363.4,
+   "text": " east, and itókaǧata for south.",
+   "speaker": "SPEAKER_00"
+  },
+  {
+   "start": 364.55,
+   "end": 369.26,
+   "text": " Those are quite long words. Do the students struggle with them?",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 369.91,
+   "end": 380.8,
+   "text": " They do. They really do. wiyóȟiyaŋpata is a mouthful for a freshman! They struggle with the sequence of the sounds. And the spelling... well, with",
+   "speaker": "SPEAKER_00"
+  },
+  {
+   "start": 381.01,
+   "end": 391.6,
+   "text": " wiyóȟpeyata, they often miss the ȟ. They'll write 'wiyopeyata' and it's just... it's missing that breathy sound. And wazíyata, they might forget the accent on",
+   "speaker": "SPEAKER_00"
+  },
+  {
+   "start": 391.8,
+   "end": 392.9,
+   "text": " the í.",
+   "speaker": "SPEAKER_00"
+  },
+  {
+   "start": 393.71,
+   "end": 398.44,
+   "text": " When they make those mistakes, how do you correct them?",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 399.51,
+   "end": 410.09,
+   "text": " I try to, um, I try to connect it back to the sound. I'll say, 'Listen to the breath in the middle,' or 'Make that",
+   "speaker": "SPEAKER_00"
+  },
+  {
+   "start": 410.21,
+   "end": 420.93,
+   "text": " vowel longer.' I don't want them to just memorize a string of letters. I want them to hear the word in their head when they",
+   "speaker": "SPEAKER_00"
+  },
+  {
+   "start": 421.16,
+   "end": 422.53,
+   "text": " see the spelling.",
+   "speaker": "SPEAKER_00"
+  },
+  {
+   "start": 423.79,
+   "end": 429.96,
+   "text": " Do you ever find that students prefer the simplified spelling, even if it's 'wrong'?",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 431.27,
+   "end": 442.22,
+   "text": " All the time. They'll ask me, 'Teacher, why can't we just write it like this?' and show me a text message or something. And I",
+   "speaker": "SPEAKER_00"
+  },
+  {
+   "start": 442.49,
+   "end": 453.45,
+   "text": " have to explain that, um, while it's fine for a quick text, if they want to really *know* the language, they need the marks. It's",
+   "speaker": "SPEAKER_00"
+  },
+  {
+   "start": 453.73,
+   "end": 458.67,
+   "text": " about precision. It's about... it's about respect for the language, really.",
+   "speaker": "SPEAKER_00"
+  },
+  {
+   "start": 459.98,
+   "end": 466.19,
+   "text": " Can you elaborate on that? How does spelling relate to respect for the language?",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 467.09,
+   "end": 477.86,
+   "text": " Well, you know, the marks aren't just extra decorations. They represent actual, distinct sounds that are part of our identity. When we strip them away,",
+   "speaker": "SPEAKER_00"
+  },
+  {
+   "start": 477.96,
+   "end": 488.55,
+   "text": " we're, um, we're kind of flattening the language. We're making it look more like English. If we want Lakota to be a living, breathing language,",
+   "speaker": "SPEAKER_00"
+  },
+  {
+   "start": 488.61,
+   "end": 494.67,
+   "text": " it has to be written in a way that reflects how it actually sounds.",
+   "speaker": "SPEAKER_00"
+  },
+  {
+   "start": 495.98,
+   "end": 505.69,
+   "text": " That's a powerful perspective. Do you feel like the current textbooks are helping with this, or are they adding to the confusion?",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 506.8,
+   "end": 517.54,
+   "text": " The textbooks are good, they're... they're a step up. They're consistent. That's the main thing. They use the standard orthography throughout. But, uh, the problem",
+   "speaker": "SPEAKER_00"
+  },
+  {
+   "start": 517.82,
+   "end": 528.47,
+   "text": " is the world outside the classroom. The world is inconsistent. So the textbook provides the foundation, but then the student goes out and sees 'waziyata'",
+   "speaker": "SPEAKER_00"
+  },
+  {
+   "start": 528.54,
+   "end": 533.22,
+   "text": " on a sign, and the foundation gets, um, it gets shaken.",
+   "speaker": "SPEAKER_00"
+  },
+  {
+   "start": 534.31,
+   "end": 539.87,
+   "text": " How do you handle that 'shaking of the foundation' in your lessons?",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 540.52,
+   "end": 551.12,
+   "text": " I actually bring it up! I'll show them a photo of a sign or a screenshot of a post where the spelling is... well, it's",
+   "speaker": "SPEAKER_00"
+  },
+  {
+   "start": 551.18,
+   "end": 561.83,
+   "text": " simplified. And we'll analyze it. We'll say, 'Okay, what's missing here? What sound is lost when we write it this way?' It turns the confusion",
+   "speaker": "SPEAKER_00"
+  },
+  {
+   "start": 562.06,
+   "end": 564.02,
+   "text": " into a learning moment.",
+   "speaker": "SPEAKER_00"
+  },
+  {
+   "start": 565.05,
+   "end": 568.38,
+   "text": " That sounds like a very practical approach.",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 569.71,
+   "end": 579.39,
+   "text": " It has to be. We don't have time for them to be confused for months. We need to build their confidence quickly.",
+   "speaker": "SPEAKER_00"
+  },
+  {
+   "start": 580.24,
+   "end": 588.57,
+   "text": " You mentioned earlier that some students grew up hearing it. Do they have an easier time with the orthography?",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 589.44,
+   "end": 600.39,
+   "text": " It's a double-edged sword, really. They already have the sounds in their heads, so when they see the ŋ or the ȟ, they go, 'Oh,",
+   "speaker": "SPEAKER_00"
+  },
+  {
+   "start": 600.58,
+   "end": 611.52,
+   "text": " that makes sense!' They have that mental connection. But, um, sometimes they struggle because they're trying to write exactly what they hear, and they might",
+   "speaker": "SPEAKER_00"
+  },
+  {
+   "start": 611.57,
+   "end": 621.57,
+   "text": " not realize there's a standardized way to represent that sound on paper. They might try to invent their own way of writing it.",
+   "speaker": "SPEAKER_00"
+  },
+  {
+   "start": 622.03,
+   "end": 625.14,
+   "text": " So they create their own phonetic systems?",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 626.02,
+   "end": 635.97,
+   "text": " Sometimes! They'll write things that make sense to them but wouldn't be recognized by anyone else using the standard. It's a common hurdle.",
+   "speaker": "SPEAKER_00"
+  },
+  {
+   "start": 637.17,
+   "end": 646.12,
+   "text": " When you're teaching the four directions, like itókaǧata, how do you help them with the more complex parts of the word?",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 647.17,
+   "end": 657.83,
+   "text": " I break it down. I'll say, 'Let's look at the middle part first.' We'll focus on the ǧ. We'll practice that sound, that, um, that",
+   "speaker": "SPEAKER_00"
+  },
+  {
+   "start": 657.91,
+   "end": 668.74,
+   "text": " voiced version of the h sound. Once they feel comfortable with the individual pieces, then we put the whole word together. It's like building blocks.",
+   "speaker": "SPEAKER_00"
+  },
+  {
+   "start": 669.22,
+   "end": 674.98,
+   "text": " And what about the vowel marks? The ones like on ská or zí?",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 676.07,
+   "end": 686.74,
+   "text": " Those are crucial for the rhythm. Lakota has a very specific cadence. If you don't get the long and short vowels right, the whole 'music'",
+   "speaker": "SPEAKER_00"
+  },
+  {
+   "start": 686.82,
+   "end": 697.57,
+   "text": " of the sentence is off. I tell my students, 'Think of the marks as the notes in a song.' If you miss a note, the",
+   "speaker": "SPEAKER_00"
+  },
+  {
+   "start": 697.83,
+   "end": 700.0,
+   "text": " song doesn't sound right.",
+   "speaker": "SPEAKER_00"
+  },
+  {
+   "start": 701.46,
+   "end": 703.83,
+   "text": " Mm-hmm. That's a great analogy.",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 704.92,
+   "end": 713.03,
+   "text": " Thanks. I try. It helps them see it as something beautiful, not just a set of rules to follow.",
+   "speaker": "SPEAKER_00"
+  },
+  {
+   "start": 713.87,
+   "end": 723.55,
+   "text": " Do you find that students are more motivated when they can see the connection between the written word and their daily lives?",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 724.77,
+   "end": 735.75,
+   "text": " Absolutely. If we're talking about colors, and I can show them a picture of a sápa-colored shirt, or if we're talking about directions and we",
+   "speaker": "SPEAKER_00"
+  },
+  {
+   "start": 735.94,
+   "end": 744.39,
+   "text": " use it to navigate the school hallway, it sticks. It becomes real. It's not just something in a book.",
+   "speaker": "SPEAKER_00"
+  },
+  {
+   "start": 745.36,
+   "end": 752.67,
+   "text": " Has there been any pushback from parents or the community regarding the use of the standard orthography?",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 753.69,
+   "end": 764.38,
+   "text": " A little bit. Some of the elders, they... they prefer the way they learned it. They don't see the need for the ȟ or the",
+   "speaker": "SPEAKER_00"
+  },
+  {
+   "start": 764.62,
+   "end": 775.24,
+   "text": " ǧ. They feel like it's making the language too complicated. I try to be respectful, though. I tell them, 'I know this isn't how you",
+   "speaker": "SPEAKER_00"
+  },
+  {
+   "start": 775.54,
+   "end": 785.44,
+   "text": " learned it, but we're using this to help the kids connect with the wider world of Lakota studies and to keep things consistent.'",
+   "speaker": "SPEAKER_00"
+  },
+  {
+   "start": 786.49,
+   "end": 790.17,
+   "text": " That sounds like a delicate balance to maintain.",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 791.51,
+   "end": 802.35,
+   "text": " It is. It's always a balance. You want to honor the tradition, but you also have to, um, you have to give the next generation",
+   "speaker": "SPEAKER_00"
+  },
+  {
+   "start": 802.62,
+   "end": 808.25,
+   "text": " the tools they need to actually use the language in a modern context.",
+   "speaker": "SPEAKER_00"
+  },
+  {
+   "start": 809.52,
+   "end": 813.46,
+   "text": " What's your hope for the future of Lakota literacy?",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 814.38,
+   "end": 825.31,
+   "text": " I hope that, eventually, the standard orthography becomes the norm everywhere. On signs, on websites, in books. I hope that when a student sees a",
+   "speaker": "SPEAKER_00"
+  },
+  {
+   "start": 825.5,
+   "end": 836.25,
+   "text": " word, they don't have to think, 'Which version is this?' I want them to just see the word and, you know, feel it. I want",
+   "speaker": "SPEAKER_00"
+  },
+  {
+   "start": 836.34,
+   "end": 841.46,
+   "text": " the writing to be as natural to them as the speaking.",
+   "speaker": "SPEAKER_00"
+  },
+  {
+   "start": 842.21,
+   "end": 851.11,
+   "text": " That's a very clear vision. Thank you for sharing your experiences with us. It's been really helpful for our research.",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 851.91,
+   "end": 856.66,
+   "text": " No problem. I'm glad I could help. It's an important topic.",
+   "speaker": "SPEAKER_00"
+  },
+  {
+   "start": 857.9,
+   "end": 862.63,
+   "text": " Yes, it is. Thank you again. Have a good day.",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 863.82,
+   "end": 865.3,
+   "text": " You too. Bye.",
+   "speaker": "SPEAKER_00"
+  }
+ ]
+}

@@ -1,0 +1,660 @@
+{
+ "note": "Synthetic interview generated for software testing. Fictional speakers and content, not research data.",
+ "language": "en",
+ "segments": [
+  {
+   "start": 1.0,
+   "end": 11.85,
+   "text": " Okay, um, can we just start by, uh, confirming that you're okay to proceed with this recording for the research project? We've gone over the",
+   "speaker": "SPEAKER_00"
+  },
+  {
+   "start": 11.93,
+   "end": 20.54,
+   "text": " consent form, but I just want to make sure you're still comfortable talking about your experiences with the Lakota language.",
+   "speaker": "SPEAKER_00"
+  },
+  {
+   "start": 21.48,
+   "end": 31.24,
+   "text": " Yes, yes. I remember. It's fine. It's important, I think. For the young ones to, you know, to understand how it was.",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 32.23,
+   "end": 42.93,
+   "text": " Mm-hmm. Thank you. So, I'd love to start at the beginning, if that's alright. When you think back to your childhood, how did Lakota fit",
+   "speaker": "SPEAKER_00"
+  },
+  {
+   "start": 43.1,
+   "end": 44.97,
+   "text": " into your daily life?",
+   "speaker": "SPEAKER_00"
+  },
+  {
+   "start": 45.69,
+   "end": 56.43,
+   "text": " Oh, it was everything. It was... it was the sound of the house. My, um, my unci, she, she spoke it all day. And my",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 56.49,
+   "end": 67.5,
+   "text": " tunkasila, my grandfather, he... he didn't really use much English. Even when we, we started going to the school, at home, it was just Lakota.",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 67.67,
+   "end": 78.42,
+   "text": " You know? You'd wake up and hear unci, come eat' or something like that. It wasn't a choice, it was just... it was the way",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 78.65,
+   "end": 79.79,
+   "text": " we lived.",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 80.38,
+   "end": 85.06,
+   "text": " So it was the primary language of your home environment.",
+   "speaker": "SPEAKER_00"
+  },
+  {
+   "start": 86.26,
+   "end": 97.25,
+   "text": " Exactly. It wasn't like, 'let's speak Lakota now.' It was just... the air. But then, well, then school happened. And that changed things. Very quickly.",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 98.0,
+   "end": 107.2,
+   "text": " Could you tell me more about that transition? What was it like moving from a Lakota-speaking home to an English-speaking school?",
+   "speaker": "SPEAKER_00"
+  },
+  {
+   "start": 107.72,
+   "end": 118.29,
+   "text": " It was... it was hard. It was a shock to the system. You go from being a person who knows exactly what is happening, you",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 118.42,
+   "end": 128.94,
+   "text": " understand every word, and then suddenly, you're in this place where you're... you're silent. Because if you spoke, if you used the words you knew,",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 129.2,
+   "end": 139.87,
+   "text": " you'd get in trouble. They'd tell us, 'No Lakota in the classroom.' They'd, um, they'd punish us. It made me feel like my words were...",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 140.11,
+   "end": 147.99,
+   "text": " like they were wrong. Or bad. Even though they were the words my unci used to comfort me.",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 148.65,
+   "end": 153.07,
+   "text": " That sounds like a very difficult experience for a child.",
+   "speaker": "SPEAKER_00"
+  },
+  {
+   "start": 153.8,
+   "end": 164.62,
+   "text": " It was. It made you want to hide it. You'd try to push it down, you know? To be good at English so you wouldn't",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 164.9,
+   "end": 175.85,
+   "text": " get in trouble. But the words, they don't just go away. They stay in your head, even if you aren't allowed to say them out",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 175.97,
+   "end": 176.72,
+   "text": " loud.",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 177.44,
+   "end": 187.29,
+   "text": " When you were learning English in school, did you find it difficult to translate the concepts you already knew in Lakota into English?",
+   "speaker": "SPEAKER_00"
+  },
+  {
+   "start": 187.9,
+   "end": 198.48,
+   "text": " Yes. All the time. Because English... it's a very straight language. It's very... it's very direct. But Lakota, it's different. The way we name things,",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 198.7,
+   "end": 209.25,
+   "text": " the way we describe the world, it's more... it's more connected. Like, when we talk about Wakan Tanka. In the books, or when the teachers",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 209.37,
+   "end": 214.87,
+   "text": " talked, they would say 'Great Spirit.' Or sometimes 'Great Mystery.' But, um...",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 215.78,
+   "end": 218.9,
+   "text": " But those translations didn't quite capture it?",
+   "speaker": "SPEAKER_00"
+  },
+  {
+   "start": 220.04,
+   "end": 230.81,
+   "text": " No. Not at all. 'Great Spirit' sounds like... like a person in the sky. Like a character in a story. But Wakan Tanka, it's not",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 230.94,
+   "end": 241.63,
+   "text": " just a person. It's the... it's the sacredness itself. It's the power in everything. And 'Great Mystery'... well, that's closer, I suppose. It captures the",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 241.76,
+   "end": 252.65,
+   "text": " part that we can't fully grasp. But even then, when you say 'Great Mystery' in English, it feels like you're talking about a puzzle. Something",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 252.82,
+   "end": 263.44,
+   "text": " you need to solve. But in Lakota, it's more about... it's about the presence. It's about the awe. English just... it doesn't have the room",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 263.71,
+   "end": 265.44,
+   "text": " for that depth.",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 266.84,
+   "end": 274.15,
+   "text": " That's a really important distinction. It sounds like the English words feel too small for the concept.",
+   "speaker": "SPEAKER_00"
+  },
+  {
+   "start": 275.41,
+   "end": 286.13,
+   "text": " Yes, exactly. They are too small. Like trying to put the ocean in a cup. You can take some of it, sure, but you've lost",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 286.26,
+   "end": 290.81,
+   "text": " the scale of it. You've lost the feeling of it.",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 291.46,
+   "end": 300.55,
+   "text": " I see. Moving to the actual sounds of the language, do you find that English has difficulty representing certain Lakota sounds?",
+   "speaker": "SPEAKER_00"
+  },
+  {
+   "start": 301.56,
+   "end": 312.28,
+   "text": " Oh, immensely. If you try to write Lakota in English letters, you're going to lose so much. Take the h sound. That... that breathy sound.",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 312.56,
+   "end": 323.56,
+   "text": " In English, we have 'h', but the h, it's deeper. It's more... it's more in the throat. If you don't get that h right, the",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 323.85,
+   "end": 328.97,
+   "text": " word changes. Or it just sounds... hollow. Like it's missing its heart.",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 329.72,
+   "end": 335.41,
+   "text": " Could you give an example of a word where that sound is vital?",
+   "speaker": "SPEAKER_00"
+  },
+  {
+   "start": 336.07,
+   "end": 346.65,
+   "text": " Well, even in the names. Or words like tunkasila. You see that t? That's a different sound too. It's a bit more... forceful. And then",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 346.77,
+   "end": 357.39,
+   "text": " there's the glottal stop. You know, that little catch in the throat? Like in unci if you pronounce it a certain way, or in other",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 357.52,
+   "end": 368.4,
+   "text": " words where the breath just... stops suddenly. English doesn't really use those stops the same way. To an English speaker, it might sound like a",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 368.61,
+   "end": 378.37,
+   "text": " mistake, like you just tripped over your tongue. But it's not a mistake. It's the rhythm. It's the... the pulse of the language.",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 379.75,
+   "end": 384.73,
+   "text": " So the rhythm itself is tied to those specific phonetic markers.",
+   "speaker": "SPEAKER_00"
+  },
+  {
+   "start": 385.56,
+   "end": 396.43,
+   "text": " Right. It's not just about the letters on a page. It's about how the air moves. When you speak Lakota, you're using your whole breath.",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 396.54,
+   "end": 407.36,
+   "text": " It's more... it's more physical than English. English stays mostly in the mouth and the front of the teeth. Lakota, it comes from deeper. From",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 407.57,
+   "end": 409.87,
+   "text": " the chest, from the throat.",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 410.95,
+   "end": 415.9,
+   "text": " That makes sense. It sounds like a much more visceral experience.",
+   "speaker": "SPEAKER_00"
+  },
+  {
+   "start": 416.79,
+   "end": 427.7,
+   "text": " It is. And because of that, when you are forced to switch to English, it feels like... like you're being forced to breathe differently. Like",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 427.96,
+   "end": 429.51,
+   "text": " you're being constricted.",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 430.05,
+   "end": 441.01,
+   "text": " That's a powerful metaphor. Speaking of connection, you've mentioned before how certain phrases carry a weight that's hard to translate. Could you talk about mitakuye",
+   "speaker": "SPEAKER_00"
+  },
+  {
+   "start": 441.07,
+   "end": 442.08,
+   "text": " oyasin?",
+   "speaker": "SPEAKER_00"
+  },
+  {
+   "start": 443.22,
+   "end": 454.18,
+   "text": " Mm. mitakuye oyasin. That is... that is a very big phrase. People often translate it as 'all my relatives' or 'all my relations.' And, I",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 454.4,
+   "end": 463.28,
+   "text": " mean, technically, that's true. But it's so much more than just family. It's not just about your cousins or your uncles.",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 464.71,
+   "end": 468.92,
+   "text": " How would you describe the scope of it then?",
+   "speaker": "SPEAKER_00"
+  },
+  {
+   "start": 469.7,
+   "end": 480.65,
+   "text": " It's everything. It's the trees. It's the birds. It's the water. It's the stones. When you say mitakuye oyasin, you are acknowledging that you are",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 480.9,
+   "end": 491.52,
+   "text": " not... you are not an island. You are part of this whole, living web. You are saying that everything around you is connected to you,",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 491.78,
+   "end": 502.47,
+   "text": " and you are connected to everything. It's a way of... of placing yourself in the world. Not as the center, but as a part. In",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 502.52,
+   "end": 513.5,
+   "text": " English, when you say 'all my relatives,' it sounds like a social group. It sounds like a family reunion. It doesn't have that... that cosmic",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 513.7,
+   "end": 514.58,
+   "text": " connection.",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 515.46,
+   "end": 520.19,
+   "text": " So it's an expression of interconnectedness rather than just kinship?",
+   "speaker": "SPEAKER_00"
+  },
+  {
+   "start": 521.45,
+   "end": 532.28,
+   "text": " Yes. Precisely. It's a worldview. When I say it, I feel... I feel a sense of responsibility. If everything is my relative, then I have",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 532.51,
+   "end": 543.37,
+   "text": " to treat the earth and the animals with the same respect I would show my own unci. It's a way of living, not just a",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 543.61,
+   "end": 545.06,
+   "text": " phrase you say.",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 545.77,
+   "end": 550.93,
+   "text": " It sounds like the language itself carries the values of the culture.",
+   "speaker": "SPEAKER_00"
+  },
+  {
+   "start": 552.18,
+   "end": 563.16,
+   "text": " It does. The language and the way of life, they can't be separated. You can't take the words out of the culture and expect them",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 563.33,
+   "end": 574.16,
+   "text": " to work the same way. It's like... like trying to take a plant out of its soil. You can move it, sure, but it won't",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 574.25,
+   "end": 580.75,
+   "text": " thrive unless it has the same earth, the same sun, the same... the same everything.",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 581.52,
+   "end": 592.42,
+   "text": " That's a very poignant way to put it. Thinking back to your learning process, as an adult, have you found it difficult to reclaim those",
+   "speaker": "SPEAKER_00"
+  },
+  {
+   "start": 592.67,
+   "end": 596.75,
+   "text": " parts of the language that were suppressed in school?",
+   "speaker": "SPEAKER_00"
+  },
+  {
+   "start": 597.35,
+   "end": 607.98,
+   "text": " It's been... a journey. It's not easy. You have these gaps in your memory. You remember the sounds, you remember the feeling of the words,",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 608.24,
+   "end": 618.88,
+   "text": " but sometimes the... the connection to the formal structure is gone. You have to relearn it, but it's a different kind of learning. It's not",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 618.95,
+   "end": 629.84,
+   "text": " like learning a new language from a book. It's more like... it's like trying to remember a dream. You know it was there, you know",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 630.09,
+   "end": 637.28,
+   "text": " how it felt, but you have to work hard to bring the details back into focus.",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 637.95,
+   "end": 646.63,
+   "text": " Do you find yourself using English to explain Lakota concepts to others, or do you try to keep them separate?",
+   "speaker": "SPEAKER_00"
+  },
+  {
+   "start": 647.54,
+   "end": 658.41,
+   "text": " I do both, I think. If I'm talking to someone who doesn't know, I have to use English to bridge the gap. But I try",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 658.63,
+   "end": 669.5,
+   "text": " to... I try to use the Lakota words first. I'll say the word, and then I'll try to explain it. But I'm always aware that",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 669.79,
+   "end": 676.96,
+   "text": " the explanation is... is a compromise. I'm always aware that I'm losing something in the translation.",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 677.88,
+   "end": 685.48,
+   "text": " Do you think that the written orthography—the way we write the words down—helps or hinders that process?",
+   "speaker": "SPEAKER_00"
+  },
+  {
+   "start": 686.69,
+   "end": 697.25,
+   "text": " It's a double-edged sword. On one hand, you need the writing to teach the young ones. You need to show them, 'Look, this is how",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 697.46,
+   "end": 708.24,
+   "text": " you spell it, this is how the h goes here.' It gives them a foundation. But on the other hand, if they only see the",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 708.34,
+   "end": 719.05,
+   "text": " written word, they might forget the... the breath. They might see the letters and think they know the word, but if they don't hear the",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 719.29,
+   "end": 728.06,
+   "text": " sound, they don't really *know* it. They might pronounce it too much like English, and then the essence is gone.",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 729.14,
+   "end": 735.02,
+   "text": " So the visual aspect can sometimes be a distraction from the auditory reality?",
+   "speaker": "SPEAKER_00"
+  },
+  {
+   "start": 736.3,
+   "end": 747.04,
+   "text": " Yes. It can. I always tell the kids, 'Don't just look at the page. Listen to the wind. Listen to your elders.' The writing is",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 747.13,
+   "end": 756.42,
+   "text": " just a map. But the map isn't the territory. You have to actually walk the land to know where you are.",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 757.6,
+   "end": 768.51,
+   "text": " That's a wonderful way to describe it. I want to touch on the spelling again. You mentioned the h and the t. When you were",
+   "speaker": "SPEAKER_00"
+  },
+  {
+   "start": 768.77,
+   "end": 773.9,
+   "text": " learning to write, were there specific patterns that were difficult to grasp?",
+   "speaker": "SPEAKER_00"
+  },
+  {
+   "start": 775.0,
+   "end": 785.53,
+   "text": " The diacritics... the little marks above the letters. To a child, they look like... like extra work. Like they're just there to make it harder.",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 785.77,
+   "end": 796.4,
+   "text": " But once you realize that those marks are the only way to tell the difference between two completely different words... then you understand. If you",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 796.7,
+   "end": 807.46,
+   "text": " miss one little mark, you've changed the whole meaning. It requires a lot of... a lot of precision. And precision is something that was... well,",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 807.76,
+   "end": 818.42,
+   "text": " it wasn't something we were encouraged to use in English class. In English, you can be a bit messy with your spelling and people still",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 818.71,
+   "end": 824.8,
+   "text": " get you. In Lakota, you have to be careful. You have to be intentional.",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 825.61,
+   "end": 830.52,
+   "text": " It sounds like it requires a different kind of mental discipline.",
+   "speaker": "SPEAKER_00"
+  },
+  {
+   "start": 831.07,
+   "end": 842.02,
+   "text": " It does. It's a discipline of respect. If you are careful with the spelling, you are showing respect to the word, and to the people",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 842.13,
+   "end": 850.36,
+   "text": " who spoke it before you. It's not just about being 'correct.' It's about being... being truthful to the language.",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 850.85,
+   "end": 861.28,
+   "text": " How does it feel when you successfully use a word in its full, intended sense? When you feel that connection we've been talking about?",
+   "speaker": "SPEAKER_00"
+  },
+  {
+   "start": 862.0,
+   "end": 872.78,
+   "text": " It feels... like coming home. It's a warmth in the chest. Even when I'm old, even when my English is better than my Lakota in",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 872.94,
+   "end": 883.71,
+   "text": " some ways, when I use a word like mitakuye oyasin correctly, it's like... it's like I'm standing on solid ground again. It's a sense of...",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 884.01,
+   "end": 893.52,
+   "text": " of belonging. It reminds me of who I am, and where I come from. It's more than just communication. It's... it's identity.",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 894.88,
+   "end": 904.05,
+   "text": " That is a very profound sentiment. It seems the language is much more than just a tool for communication for you.",
+   "speaker": "SPEAKER_00"
+  },
+  {
+   "start": 904.84,
+   "end": 915.69,
+   "text": " No, it isn't. It's the vessel. It holds the history, the values, the way we see the world. If the vessel breaks, the water spills",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 915.91,
+   "end": 921.47,
+   "text": " out. And once it's spilled... it's very hard to put it back together.",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 922.37,
+   "end": 932.9,
+   "text": " We've covered a lot of ground today, from the personal history of your childhood to the deep philosophical meanings behind certain words and the technical",
+   "speaker": "SPEAKER_00"
+  },
+  {
+   "start": 933.07,
+   "end": 941.96,
+   "text": " aspects of the sounds and spelling. Is there anything else you'd like to add about your experience with the language?",
+   "speaker": "SPEAKER_00"
+  },
+  {
+   "start": 942.7,
+   "end": 953.32,
+   "text": " Just... um... just tell the young people that it's worth it. Even if it's hard. Even if the schools tried to take it away. It's",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 953.5,
+   "end": 962.29,
+   "text": " still there, waiting for them. It's in their blood. They just have to... they just have to listen for it.",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 962.93,
+   "end": 972.14,
+   "text": " Thank you so much for sharing your thoughts and your experiences with us. This has been incredibly helpful for our research.",
+   "speaker": "SPEAKER_00"
+  },
+  {
+   "start": 973.5,
+   "end": 976.42,
+   "text": " You're welcome. I hope it helps.",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 977.41,
+   "end": 979.76,
+   "text": " Thank you. We're done here.",
+   "speaker": "SPEAKER_00"
+  }
+ ]
+}

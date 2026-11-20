@@ -1,0 +1,36 @@
+[project]
+name = "rag-interviews"
+version = "0.1.0"
+description = "Local retrieval and browsing tool for interview transcripts"
+requires-python = ">=3.10"
+dependencies = [
+    "fastapi>=0.115",
+    "uvicorn>=0.30",
+    "python-multipart>=0.0.9",
+    "python-docx>=1.1",
+    "httpx>=0.27",
+    "numpy>=1.26",
+    "PyStemmer>=2.2",
+    "rapidfuzz>=3.9",
+    "sentence-transformers>=5.1",
+    "torch>=2.6",
+]
+
+[dependency-groups]
+dev = ["pytest>=8"]
+
+[tool.uv]
+package = false
+
+# CUDA build of PyTorch on Windows and Linux. macOS takes the default build (Metal).
+[tool.uv.sources]
+torch = [{ index = "pytorch-cu128", marker = "sys_platform != 'darwin'" }]
+
+[[tool.uv.index]]
+name = "pytorch-cu128"
+url = "https://download.pytorch.org/whl/cu128"
+explicit = true
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]

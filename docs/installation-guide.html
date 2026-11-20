@@ -1,0 +1,277 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Installing Interview Explorer</title>
+<style>
+  :root {
+    --bg: #fafaf9; --text: #1c1917; --muted: #57534e; --line: #e7e5e4; --card: #ffffff;
+    --accent: #0f766e; --note-bg: #fffbeb; --note-text: #78350f; --code-bg: #f5f5f4;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #1c1917; --text: #f5f5f4; --muted: #a8a29e; --line: #44403c; --card: #292524;
+      --accent: #2dd4bf; --note-bg: #422006; --note-text: #fde68a; --code-bg: #292524;
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: var(--bg); color: var(--text);
+    font: 16px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  }
+  main { max-width: 780px; margin: 0 auto; padding: 40px 20px 80px; }
+  h1 { font-size: 30px; line-height: 1.2; margin: 0 0 8px; letter-spacing: -0.01em; }
+  h2 { font-size: 21px; margin: 48px 0 12px; padding-top: 12px; border-top: 1px solid var(--line); }
+  h3 { font-size: 17px; margin: 28px 0 8px; }
+  p, li { color: var(--text); }
+  .lead { color: var(--muted); font-size: 17px; margin: 0 0 24px; }
+  a { color: var(--accent); }
+  code, kbd {
+    font: 0.9em ui-monospace, "Cascadia Mono", Menlo, Consolas, monospace;
+    background: var(--code-bg); border-radius: 4px; padding: 1px 5px;
+  }
+  kbd { border: 1px solid var(--line); }
+  ol.steps { padding-left: 0; list-style: none; counter-reset: step; }
+  ol.steps > li { counter-increment: step; position: relative; padding: 0 0 18px 44px; }
+  ol.steps > li::before {
+    content: counter(step); position: absolute; left: 0; top: 0;
+    width: 28px; height: 28px; border-radius: 50%; background: var(--accent); color: var(--bg);
+    font-weight: 600; font-size: 14px; display: grid; place-items: center;
+  }
+  ul { padding-left: 22px; }
+  table { width: 100%; border-collapse: collapse; margin: 12px 0; font-size: 15px; }
+  th, td { text-align: left; padding: 8px 10px; border-bottom: 1px solid var(--line); vertical-align: top; }
+  th { font-weight: 600; color: var(--muted); font-size: 13px; text-transform: uppercase; letter-spacing: 0.04em; }
+  .note { background: var(--note-bg); color: var(--note-text); border-radius: 8px; padding: 12px 16px; margin: 12px 0; }
+  .note p, .note li { color: var(--note-text); margin: 4px 0; }
+  figure { margin: 16px 0 8px; }
+  figure img { max-width: 100%; border: 1px solid var(--line); border-radius: 8px; display: block; }
+  figcaption { color: var(--muted); font-size: 14px; margin-top: 6px; }
+  nav.toc { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 14px 20px; }
+  nav.toc ol { margin: 6px 0 0; padding-left: 20px; }
+  nav.toc a { text-decoration: none; }
+  @media print {
+    body { background: #fff; color: #000; }
+    nav.toc { display: none; }
+    h2 { break-before: auto; }
+    figure, .note, table { break-inside: avoid; }
+  }
+</style>
+</head>
+<body>
+<main>
+
+<h1>Installing Interview Explorer</h1>
+<p class="lead">
+  Interview Explorer reads interview transcripts and answers questions about them, citing the passages each
+  answer comes from. It runs on your own computer. Once it is set up, it works without internet, and the
+  interviews stay on the computer.
+</p>
+
+<nav class="toc">
+  <strong>Contents</strong>
+  <ol>
+    <li><a href="#before">Before you start</a></li>
+    <li><a href="#models">The model your computer gets</a></li>
+    <li><a href="#windows">Install on Windows</a></li>
+    <li><a href="#mac">Install on a Mac</a></li>
+    <li><a href="#setup">The Setup page</a></li>
+    <li><a href="#daily">Starting and stopping the app</a></li>
+    <li><a href="#examples">Try it with the example interviews</a></li>
+    <li><a href="#data">Your projects and backups</a></li>
+    <li><a href="#uninstall">Uninstalling</a></li>
+    <li><a href="#help">If something goes wrong</a></li>
+  </ol>
+</nav>
+
+<h2 id="before">1. Before you start</h2>
+<table>
+  <tr><th>You need</th><th>Details</th></tr>
+  <tr>
+    <td>A computer</td>
+    <td>Windows 10 or 11 with an NVIDIA graphics card (8 GB or more), or a Mac with an Apple processor (M1 or
+      later) and 16 GB of memory or more. Other computers run the app on the processor, at minutes per answer.</td>
+  </tr>
+  <tr>
+    <td>Memory</td>
+    <td>32 GB on Windows. The installer turns off a prompt cache in Ollama that would otherwise take up to 8 GB
+      more (the setting <code>LLAMA_ARG_CACHE_RAM=0</code> for your account). Close large programs, such as other
+      AI tools, during long tasks like sweeping every interview.</td>
+  </tr>
+  <tr>
+    <td>Free disk space</td>
+    <td>About 40 GB on the system drive (drive C: on Windows). The models take 10 to 25 GB, and Windows also
+      needs room on that drive to extend its memory while a model loads.</td>
+  </tr>
+  <tr><td>Internet</td><td>Needed during the setup only. It downloads 15 to 30 GB in all.</td></tr>
+  <tr><td>Time</td><td>About an hour, most of it waiting for downloads.</td></tr>
+</table>
+<p>The setup installs two free programs when the computer lacks them. <strong>uv</strong> manages the Python
+  language the app is written in, and <strong>Ollama</strong> runs the answer model. Both work without an account.</p>
+
+<h2 id="models">2. The model your computer gets</h2>
+<p>The answer model writes the answers. The setup looks at the graphics card and picks the largest model that
+  fits in its memory, since a model that fits answers fast and loads reliably.</p>
+<table>
+  <tr><th>Your computer</th><th>Answer model</th><th>Download</th></tr>
+  <tr><td>NVIDIA card with 24 GB or more (RTX 4090 desktop, RTX 3090)</td><td><code>gemma4:26b</code></td><td>18.7 GB</td></tr>
+  <tr><td>NVIDIA card with 16 GB (RTX 4090 laptop, RTX 4080)</td><td><code>gemma4:12b</code></td><td>8.0 GB</td></tr>
+  <tr><td>NVIDIA card with 8 to 12 GB</td><td><code>gemma4:e4b</code></td><td>6.6 GB</td></tr>
+  <tr><td>Mac with 32 GB of memory or more</td><td><code>gemma4:26b</code></td><td>18.7 GB</td></tr>
+  <tr><td>Mac with 24 GB of memory</td><td><code>gemma4:12b</code></td><td>8.0 GB</td></tr>
+  <tr><td>Mac with 16 GB of memory</td><td><code>gemma4:e4b</code></td><td>6.6 GB</td></tr>
+  <tr><td>No supported graphics card</td><td><code>gemma4:e4b</code></td><td>6.6 GB</td></tr>
+</table>
+<p>Two smaller models find and rank the passages (3.5 GB together). The Setup page shows which models your
+  computer gets and why, and lets you pick another answer model. Settings in the app shows the same choice
+  later.</p>
+
+<h2 id="windows">3. Install on Windows</h2>
+<ol class="steps">
+  <li><strong>Extract the zip.</strong> Right-click the zip file, choose <strong>Extract All</strong>, pick a place
+    you will keep (Documents works well) and click <strong>Extract</strong>. The app and your projects live in the
+    extracted <strong>Interview Explorer</strong> folder.</li>
+  <li><strong>Start the installer.</strong> Open the Interview Explorer folder and double-click
+    <strong>Install Interview Explorer</strong>.</li>
+  <li><strong>Allow it to run.</strong> Windows asks before running a file from the internet.
+    <ul>
+      <li>If it shows <em>Windows protected your PC</em>, click <strong>More info</strong>, then <strong>Run anyway</strong>.</li>
+      <li>If it shows <em>Open File - Security Warning</em>, click <strong>Run</strong>.</li>
+    </ul>
+  </li>
+  <li><strong>Press Enter.</strong> A black window explains the steps. After you press <kbd>Enter</kbd>, it installs
+    uv and Ollama when needed and downloads the Python packages (about 3 GB). Ollama's installer can show its own
+    window, which closes by itself. This part takes 5 to 20 minutes.</li>
+  <li><strong>Continue in the browser.</strong> A second window starts the app, and your browser opens on the
+    <a href="#setup">Setup page</a>. The first window then closes.</li>
+</ol>
+
+<h2 id="mac">4. Install on a Mac</h2>
+<ol class="steps">
+  <li><strong>Extract the zip.</strong> Double-click the zip in Downloads. Move the
+    <strong>Interview Explorer</strong> folder it creates to Documents, or another place you will keep.</li>
+  <li><strong>Start the installer.</strong> Open the folder and double-click
+    <strong>Install Interview Explorer.command</strong>.</li>
+  <li><strong>Allow it to run, once.</strong> macOS reports that it cannot verify the file. Click
+    <strong>Done</strong>. Open <strong>System Settings</strong>, then <strong>Privacy &amp; Security</strong>,
+    scroll down to the line about Install Interview Explorer, click <strong>Open Anyway</strong> and confirm with
+    your password. The installer then opens in Terminal.</li>
+  <li><strong>Press Return.</strong> Terminal explains the steps. After you press <kbd>Return</kbd>, it installs
+    uv and Ollama when needed (Ollama goes to Applications) and downloads the Python packages (about 2 GB). If
+    macOS asks whether Terminal may open files in a folder, click <strong>Allow</strong>.</li>
+  <li><strong>Continue in the browser.</strong> A new Terminal window starts the app, and your browser opens on
+    the <a href="#setup">Setup page</a>.</li>
+</ol>
+
+<h2 id="setup">5. The Setup page</h2>
+<p>The Setup page lists this computer, the three models it gets, and what is left to download.</p>
+<figure>
+  <img src="guide/setup-page.jpg" alt="The Setup page. It names the graphics card, lists the answer model gemma4:12b to download with 8.0 GB, the two search models already present, and a button labelled Download 8.0 GB and test.">
+  <figcaption>On a laptop with a 16 GB graphics card, the page picks gemma4:12b and explains why.</figcaption>
+</figure>
+<ol class="steps">
+  <li><strong>Check the answer model.</strong> The line under it says why it suits this computer. To pick another,
+    click <strong>Choose another answer model</strong>. Each model shows its size and how it would run here.
+    <figure>
+      <img src="guide/answer-models.png" alt="A list of answer models with their sizes. gemma4:12b is marked recommended and fits in the GPU's memory. gemma4:26b runs partly on the processor, so it is slower.">
+      <figcaption>A model marked "part of it runs on the processor" works, more slowly. A model marked "too large" fails to load.</figcaption>
+    </figure>
+  </li>
+  <li><strong>Download and test.</strong> Click the green button. A progress bar shows what is downloading and the
+    time left. Keep the page and the app window open until the end.</li>
+  <li><strong>Start working.</strong> After the downloads, the page tests each model. When it reads
+    <strong>Interview Explorer is ready</strong>, click <strong>Start using Interview Explorer</strong>.</li>
+</ol>
+<div class="note">
+  <p>A download that stops (a lost connection, a sleeping computer) resumes where it stopped. Click
+    <strong>Try again</strong>.</p>
+</div>
+
+<h2 id="daily">6. Starting and stopping the app</h2>
+<ul>
+  <li><strong>Windows.</strong> Double-click <strong>Interview Explorer</strong> on the desktop or in the Start menu.</li>
+  <li><strong>Mac.</strong> Double-click <strong>Interview Explorer</strong> on the desktop.</li>
+</ul>
+<p>A small window opens and the app appears in your browser. Keep that window open while you work, and close it
+  to stop the app. The app lives at <code>http://127.0.0.1:8000</code>, an address only this computer can reach.
+  The window shows the address when it differs.</p>
+<p>The first question after a start takes up to a minute while the answer model loads. The Ask page shows this
+  step and which model is in use.</p>
+
+<h2 id="examples">7. Try it with the example interviews</h2>
+<p>The folder <code>examples/synthetic-interviews</code> holds eight made-up interviews for practice.</p>
+<ol class="steps">
+  <li>In the app, choose <strong>New project…</strong> in the project list and name it, for example Examples.</li>
+  <li>Drag the eight files whose names start with <code>I-</code> onto the Library page.</li>
+  <li>Each interview shows <strong>Check speakers</strong>. Open it and confirm who is the interviewer and who is
+    the participant.</li>
+  <li>Click <strong>Build the search index</strong>. Then ask a question on the Ask page.</li>
+</ol>
+
+<h2 id="data">8. Your projects and backups</h2>
+<p>Each project lives in the <code>projects</code> folder inside the Interview Explorer folder. To back up your
+  work, copy that folder. To move to a new computer, install Interview Explorer there and copy the
+  <code>projects</code> folder into the new Interview Explorer folder. The new computer gets the models that suit
+  it.</p>
+
+<h2 id="uninstall">9. Uninstalling</h2>
+<p>Copy the <code>projects</code> folder somewhere safe first if you want to keep your work.</p>
+<h3>Windows</h3>
+<ul>
+  <li>Delete the Interview Explorer folder and the Interview Explorer shortcut on the desktop.</li>
+  <li>To free the space the models use, uninstall Ollama in <strong>Settings</strong>, <strong>Apps</strong>, then
+    delete the folders <code>.ollama</code> and <code>.cache\huggingface</code> in your user folder
+    (<code>C:\Users\your name</code>).</li>
+</ul>
+<h3>Mac</h3>
+<ul>
+  <li>Move the Interview Explorer folder and Interview Explorer on the desktop to the Trash.</li>
+  <li>To free the space the models use, move Ollama from Applications to the Trash, then delete the folders
+    <code>.ollama</code> and <code>.cache/huggingface</code> in your home folder. Finder shows these hidden folders
+    after <kbd>Cmd</kbd> <kbd>Shift</kbd> <kbd>.</kbd></li>
+</ul>
+
+<h2 id="help">10. If something goes wrong</h2>
+<table>
+  <tr><th>You see</th><th>What to do</th></tr>
+  <tr>
+    <td>"This file needs the rest of the Interview Explorer folder"</td>
+    <td>The installer ran from inside the zip. Extract the zip first (step 1), then run the installer from the
+      extracted folder.</td>
+  </tr>
+  <tr>
+    <td>A message about free disk space</td>
+    <td>Empty the Recycle Bin or the Trash and remove large files you no longer need. Then run the installer
+      again. Finished steps are kept.</td>
+  </tr>
+  <tr>
+    <td>"did not fit in memory"</td>
+    <td>Close other programs and try again. On Windows, keep 20 GB or more free on drive C:. A sweep across every
+      interview keeps the interviews it already read, so asking the same question again continues from there. If the message
+      returns, choose a smaller answer model in Settings or on the Setup page.</td>
+  </tr>
+  <tr>
+    <td>"The NVIDIA driver stopped answering"</td>
+    <td>The graphics card stopped working until the next restart. Restart the computer, then start the app again.
+      Until then, the app keeps the models chosen for the graphics card.</td>
+  </tr>
+  <tr>
+    <td>"Ollama ... is not answering"</td>
+    <td>Open Ollama from the Start menu or from Applications, wait a few seconds, then click
+      <strong>Check again</strong>.</td>
+  </tr>
+  <tr>
+    <td>The browser opens nothing</td>
+    <td>Type <code>http://127.0.0.1:8000</code> in the browser. The app window shows the exact address.</td>
+  </tr>
+  <tr>
+    <td>A transcript fails to import</td>
+    <td>The Library page names the file and the problem. Interview Explorer reads WhisperX JSON, noScribe HTML,
+      Word (.docx), .srt, .vtt, .txt and .md files.</td>
+  </tr>
+</table>
+
+</main>
+</body>
+</html>

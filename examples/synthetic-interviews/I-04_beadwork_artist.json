@@ -1,0 +1,738 @@
+{
+ "note": "Synthetic interview generated for software testing. Fictional speakers and content, not research data.",
+ "language": "en",
+ "segments": [
+  {
+   "start": 1.0,
+   "end": 11.8,
+   "text": " Alright, um, let's get started. Before we begin the recording, I just want to confirm that you're okay with being recorded for this research project",
+   "speaker": "SPEAKER_00"
+  },
+  {
+   "start": 11.9,
+   "end": 20.15,
+   "text": " on Lakota linguistics? It's just for studying how people use the language in everyday life, like in your art.",
+   "speaker": "SPEAKER_00"
+  },
+  {
+   "start": 21.0,
+   "end": 27.69,
+   "text": " Yeah, uh, no problem. I already said it was okay, but, um, yes. I'm ready.",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 28.51,
+   "end": 39.28,
+   "text": " Great, thank you. So, to start off, I'd love to talk about your process. When you finish a piece of beadwork or maybe a quillwork",
+   "speaker": "SPEAKER_00"
+  },
+  {
+   "start": 39.55,
+   "end": 48.01,
+   "text": " item, how do you decide what to call it? Do you think about titles in English or Lakota first?",
+   "speaker": "SPEAKER_00"
+  },
+  {
+   "start": 48.96,
+   "end": 59.81,
+   "text": " It's... well, it's not always a formal process, you know? Usually, I'm working, and the colors, or the shapes, they just... they start to suggest",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 60.03,
+   "end": 70.87,
+   "text": " a feeling. I'll think of a word in Lakota first. It's just more direct. If I try to think in English, it feels like I'm,",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 71.09,
+   "end": 80.63,
+   "text": " uh, I'm translating a thought that's already happened. But if I use Lakota, it's like, the title is part of the making.",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 81.68,
+   "end": 90.8,
+   "text": " That's interesting. Can you give me an example? A specific piece where the Lakota title changed how you saw the work?",
+   "speaker": "SPEAKER_00"
+  },
+  {
+   "start": 91.5,
+   "end": 102.28,
+   "text": " Mm-hmm. Right. Um, let me think. There was this one piece, a small hide bag, with lots of blue and green beads. I originally thought",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 102.51,
+   "end": 113.41,
+   "text": " about calling it 'Blue Sky' in English, but that felt... too simple? Too shallow. So I thought about the word *to*. And I realized, well,",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 113.48,
+   "end": 124.19,
+   "text": " *to* isn't just blue. It's that whole spectrum. So I ended up naming it something related to the color itself, not just the English concept",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 124.28,
+   "end": 125.69,
+   "text": " of 'blue'.",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 126.96,
+   "end": 135.91,
+   "text": " You mentioned *to*. You said it covers blue and green. How does that work when you're actually picking out your beads?",
+   "speaker": "SPEAKER_00"
+  },
+  {
+   "start": 137.07,
+   "end": 147.68,
+   "text": " It's tricky. Because, you know, when I go to the bead shop, they have these little packets labeled 'cobalt blue' or 'forest green'. And I'm",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 147.9,
+   "end": 158.85,
+   "text": " looking at them, and I'm thinking, in my head, these are all just... different shades of *to*. It’s not that I don't see the difference,",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 159.04,
+   "end": 169.87,
+   "text": " it’s just that the language, it groups them by this... this shared quality of being that cool, deep color. It's not a one-to-one map with",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 169.98,
+   "end": 179.68,
+   "text": " English. English wants to put every single shade in its own little box, but Lakota, it's more about the essence of the color.",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 180.78,
+   "end": 191.52,
+   "text": " So when you're labeling a piece for a gallery, how do you handle that? If the piece is clearly green, but you want to use",
+   "speaker": "SPEAKER_00"
+  },
+  {
+   "start": 191.66,
+   "end": 193.29,
+   "text": " the Lakota concept?",
+   "speaker": "SPEAKER_00"
+  },
+  {
+   "start": 194.2,
+   "end": 204.81,
+   "text": " That's the struggle. Right? For a gallery label, I have to be careful. If I just write *to*, a non-Lakota speaker might be confused. They",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 205.03,
+   "end": 215.64,
+   "text": " might think, 'Wait, is it blue or is it green?' So I usually, um, I'll write the Lakota word, then I'll provide the English translation,",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 215.76,
+   "end": 226.39,
+   "text": " but I try to make the English reflect the breadth. Or, I'll just choose a specific English word if I have to, but it feels",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 226.56,
+   "end": 231.87,
+   "text": " like I'm losing a little bit of the soul of the piece.",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 233.26,
+   "end": 240.82,
+   "text": " Does that ever lead to disagreements, or maybe just a feeling of frustration with the translation process?",
+   "speaker": "SPEAKER_00"
+  },
+  {
+   "start": 241.94,
+   "end": 252.9,
+   "text": " Oh, definitely. It's frustrating. You want to be accurate, but accuracy in what language? If I'm being accurate to the Lakota way of seeing the",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 253.09,
+   "end": 263.13,
+   "text": " world, the English translation might seem 'wrong' to an English speaker. It's like... it's two different ways of looking at the same bead.",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 263.62,
+   "end": 274.31,
+   "text": " Let's talk about symbols. I see a lot of star patterns in your work. Is there a specific significance to the star in your beadwork?",
+   "speaker": "SPEAKER_00"
+  },
+  {
+   "start": 275.03,
+   "end": 285.79,
+   "text": " Yes, the star is very important. We use the word *wicahpi* for star. And it's not just... it's not just a shape you draw. It",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 286.01,
+   "end": 296.54,
+   "text": " has a lot of weight. When I'm stitching a *wichahpi* pattern, I feel a certain responsibility. It's a very balanced shape. It's about center and",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 296.79,
+   "end": 297.59,
+   "text": " direction.",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 298.4,
+   "end": 308.55,
+   "text": " When you use the word *wichahpi* in your descriptions, do you find people respond differently to it than if you just said 'star'?",
+   "speaker": "SPEAKER_00"
+  },
+  {
+   "start": 309.72,
+   "end": 320.27,
+   "text": " Mm-hmm. I think so. Even if they don't know the language, the sound of it... *wicahpi*... it carries a different energy. It sounds more... grounded?",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 320.41,
+   "end": 331.17,
+   "text": " I don't know how to explain it. It's just that when I write it on a label, it signals that this isn't just a decorative",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 331.23,
+   "end": 334.71,
+   "text": " pattern. It's a symbol with a lineage.",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 336.06,
+   "end": 346.66,
+   "text": " Do you ever find yourself teaching the spelling or the pronunciation of *we chop pee* to people who visit your studio or see your work?",
+   "speaker": "SPEAKER_00"
+  },
+  {
+   "start": 347.43,
+   "end": 358.08,
+   "text": " All the time! People see the word on the label and they want to know how to say it. They'll point at the h and",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 358.32,
+   "end": 369.18,
+   "text": " go, 'How do I say this part?' And I have to explain that the *h* is like a breathy sound, you know? Like you're clearing",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 369.47,
+   "end": 380.19,
+   "text": " your throat a little bit. It's not a silent letter. If you don't pronounce the *h* in *wicahpi*, it just sounds... thin. It loses its",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 380.39,
+   "end": 380.98,
+   "text": " strength.",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 382.07,
+   "end": 389.41,
+   "text": " That sounds like a very tactile way of learning the language, through the physical act of making.",
+   "speaker": "SPEAKER_00"
+  },
+  {
+   "start": 390.42,
+   "end": 401.07,
+   "text": " It is. It really is. My hands are always moving, and my mind is... it's connecting the movement of the needle to the sounds of",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 401.2,
+   "end": 412.16,
+   "text": " the words. When I do a repetitive pattern, I'll sometimes whisper the words to myself. It's like a rhythm. *we chop pee*, stitch, stitch. *wicahpi*,",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 412.22,
+   "end": 413.39,
+   "text": " stitch, stitch.",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 414.11,
+   "end": 425.11,
+   "text": " Speaking of labels, you mentioned earlier that you choose which words to put on public labels and which to keep for your family. Can you",
+   "speaker": "SPEAKER_00"
+  },
+  {
+   "start": 425.38,
+   "end": 427.47,
+   "text": " elaborate on that distinction?",
+   "speaker": "SPEAKER_00"
+  },
+  {
+   "start": 428.14,
+   "end": 438.78,
+   "text": " Yeah, um, that's a big thing. There's a level of... privacy, I guess? Some words, or even certain combinations of words, they're for us. They're",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 438.89,
+   "end": 449.44,
+   "text": " for the family. If I make a piece for my niece, I might use a very specific term that describes a family connection or a",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 449.7,
+   "end": 460.6,
+   "text": " specific feeling that only we understand. I wouldn't put that on a museum plaque. It wouldn't make sense, and, well, it's not meant for the",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 460.66,
+   "end": 462.07,
+   "text": " public eye.",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 463.35,
+   "end": 471.94,
+   "text": " Is it because the translation would be too difficult, or is it more about the cultural ownership of the words?",
+   "speaker": "SPEAKER_00"
+  },
+  {
+   "start": 472.61,
+   "end": 483.21,
+   "text": " A bit of both. Some words are just... they're too heavy for a quick read in a gallery. But also, there's a respect for the",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 483.4,
+   "end": 494.26,
+   "text": " language. Some things are meant to be held close. You know? If you put everything on a label, you're kind of... you're kind of stripping",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 494.41,
+   "end": 505.34,
+   "text": " the mystery away. I want people to see the art, but I don't feel like I have to hand over every single piece of our",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 505.47,
+   "end": 508.96,
+   "text": " language to them on a silver platter.",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 510.18,
+   "end": 514.39,
+   "text": " That makes a lot of sense. It's about boundaries.",
+   "speaker": "SPEAKER_00"
+  },
+  {
+   "start": 514.82,
+   "end": 516.79,
+   "text": " Exactly. Boundaries. It's important.",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 517.75,
+   "end": 528.38,
+   "text": " I noticed on several of your larger pieces, you have the phrase *mitakuye oyasin* incorporated into the design or written near it. What does that",
+   "speaker": "SPEAKER_00"
+  },
+  {
+   "start": 528.66,
+   "end": 533.11,
+   "text": " phrase mean to you in the context of your art?",
+   "speaker": "SPEAKER_00"
+  },
+  {
+   "start": 533.57,
+   "end": 544.15,
+   "text": " Oh, *me talk we ya say*. That's... that's a big one. It's a very powerful phrase. Most people know it as 'all my relations', right?",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 544.24,
+   "end": 555.17,
+   "text": " But to me, when I'm working, it's more than just a translation. It's a reminder of connection. It's not just about people. It's about the",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 555.45,
+   "end": 559.49,
+   "text": " plants, the animals, the stones, the stars... it's everything.",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 560.35,
+   "end": 565.12,
+   "text": " How does that concept influence the way you choose your materials?",
+   "speaker": "SPEAKER_00"
+  },
+  {
+   "start": 566.15,
+   "end": 577.05,
+   "text": " It definitely does. When I'm using real sinew or working with natural hides, I'm thinking about *mitakuye oyasin*. I'm thinking about the connection between the",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 577.24,
+   "end": 587.91,
+   "text": " animal that gave its life and the art I'm making. It's not just a raw material. It's a relative. So, I treat it with respect.",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 588.15,
+   "end": 597.85,
+   "text": " I don't just... I don't just throw it around. I think about how that connection is being represented in the finished piece.",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 598.93,
+   "end": 608.89,
+   "text": " Does that sense of connection affect how you want people to interact with the art when they see it in a public space?",
+   "speaker": "SPEAKER_00"
+  },
+  {
+   "start": 609.43,
+   "end": 620.26,
+   "text": " I hope so. I want them to feel that, even if they don't understand the words. I want them to feel a sense of... of",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 620.32,
+   "end": 631.27,
+   "text": " interconnectedness. If they see *mitakuye oyasin* on a piece, I hope it makes them pause. I hope it makes them think about their own place",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 631.53,
+   "end": 640.97,
+   "text": " in the world, and how they're connected to everything else. Even if they just think it's a beautiful phrase, that's a start.",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 641.91,
+   "end": 652.47,
+   "text": " You've mentioned the difficulty of spelling and pronunciation. When you're writing out these labels, do you ever find yourself struggling with the standard orthography? Like,",
+   "speaker": "SPEAKER_00"
+  },
+  {
+   "start": 652.73,
+   "end": 658.61,
+   "text": " making sure the accents or the special characters are in the right place?",
+   "speaker": "SPEAKER_00"
+  },
+  {
+   "start": 659.58,
+   "end": 670.35,
+   "text": " Oh, all the time. It's actually quite stressful! You're sitting there with your computer, or a pen, and you're thinking, 'Did I put the accent",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 670.55,
+   "end": 681.08,
+   "text": " on the right vowel? Is that a *h* or an *h*?' Because if you get it wrong, it's not just a spelling error, it's like...",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 681.24,
+   "end": 692.24,
+   "text": " it's like mispronouncing the word in print. It feels disrespectful. I've spent hours looking up the correct way to write a single word just to",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 692.36,
+   "end": 694.99,
+   "text": " make sure the label is perfect.",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 695.96,
+   "end": 701.15,
+   "text": " That shows a lot of dedication to the integrity of the language.",
+   "speaker": "SPEAKER_00"
+  },
+  {
+   "start": 702.37,
+   "end": 712.98,
+   "text": " I have to. Because if I'm going to use it, I want to use it right. If I'm going to represent my culture through my",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 713.11,
+   "end": 723.65,
+   "text": " art, the language has to be as strong and as accurate as the beadwork itself. You can't have one without the other. If the beads",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 723.89,
+   "end": 730.72,
+   "text": " are perfect but the words are sloppy, the whole thing feels... off. It feels incomplete.",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 731.62,
+   "end": 742.32,
+   "text": " Do you find that younger generations of Lakota artists are approaching the language differently? Are they using it in their labels or their art in",
+   "speaker": "SPEAKER_00"
+  },
+  {
+   "start": 742.53,
+   "end": 744.23,
+   "text": " a new way?",
+   "speaker": "SPEAKER_00"
+  },
+  {
+   "start": 745.15,
+   "end": 755.98,
+   "text": " Um, I think so. I see a lot of them using it on social media, you know? In captions or in their bios. It's a",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 756.05,
+   "end": 766.79,
+   "text": " bit more... casual, maybe? But it's good. It's really good to see them reclaiming it. Some of them are using it in very modern ways,",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 766.91,
+   "end": 777.82,
+   "text": " mixing it with English in a way that feels very contemporary. It's not always the formal way I might use it, but it's their way.",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 778.09,
+   "end": 781.55,
+   "text": " And it's a way of keeping it alive.",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 782.5,
+   "end": 786.81,
+   "text": " It sounds like the language is evolving alongside the art.",
+   "speaker": "SPEAKER_00"
+  },
+  {
+   "start": 787.41,
+   "end": 798.25,
+   "text": " Yes, exactly. It's a living thing. It shouldn't be stuck in a book or a museum. It should be moving, changing, being used in the",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 798.53,
+   "end": 803.89,
+   "text": " studio, in the kitchen, in the gallery. That's how it stays strong.",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 804.64,
+   "end": 815.36,
+   "text": " When you're teaching someone—say, a student or a younger relative—about the words you use in your art, how do you approach the connection between the",
+   "speaker": "SPEAKER_00"
+  },
+  {
+   "start": 815.42,
+   "end": 817.41,
+   "text": " visual and the linguistic?",
+   "speaker": "SPEAKER_00"
+  },
+  {
+   "start": 818.28,
+   "end": 828.92,
+   "text": " I try to make them see it. I won't just say, 'This is a star, and the word is *wichahpi*.' I'll show them the pattern,",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 829.2,
+   "end": 840.02,
+   "text": " and then I'll talk about the *feeling* of the word. I'll say, 'See how the points all come from the center? That's what *wichahpi* feels",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 840.11,
+   "end": 851.12,
+   "text": " like. It's a center point.' I want them to understand that the word and the shape are two sides of the same coin. It's not",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 851.31,
+   "end": 857.58,
+   "text": " just a label you stick on something; it's the essence of the thing itself.",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 858.67,
+   "end": 863.83,
+   "text": " That's a beautiful way to teach it. It sounds very holistic.",
+   "speaker": "SPEAKER_00"
+  },
+  {
+   "start": 864.95,
+   "end": 875.54,
+   "text": " It has to be. Because our whole way of life is holistic. You can't separate the art from the language, or the language from the",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 875.65,
+   "end": 877.95,
+   "text": " land. It's all one thing.",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 879.26,
+   "end": 889.79,
+   "text": " We've talked a lot about the words and the symbols. I'm curious about the actual process of writing. When you're preparing a gallery label, do",
+   "speaker": "SPEAKER_00"
+  },
+  {
+   "start": 890.06,
+   "end": 900.75,
+   "text": " you write it out in Lakota first, or do you write the whole thing in English and then try to weave the Lakota words in?",
+   "speaker": "SPEAKER_00"
+  },
+  {
+   "start": 901.45,
+   "end": 912.38,
+   "text": " Usually, I'll start with the ideas in English, just to get my thoughts down. But then, I'll go back through and... um, I'll look for",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 912.47,
+   "end": 923.11,
+   "text": " the gaps. I'll look for the places where the English is too clunky or too plain. And that's where I'll find the Lakota word. It's",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 923.25,
+   "end": 932.77,
+   "text": " like, the English is the structure, but the Lakota is the... the color, I guess you could say. It provides the depth.",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 934.09,
+   "end": 941.55,
+   "text": " So the Lakota words act as a sort of emotional or conceptual anchor for the English text?",
+   "speaker": "SPEAKER_00"
+  },
+  {
+   "start": 942.34,
+   "end": 953.11,
+   "text": " Yes! That's a perfect way to put it. An anchor. It grounds the piece. Without it, it's just an object. With it, it's a story.",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 953.4,
+   "end": 959.79,
+   "text": " It's a connection to something much bigger than just the beads and the thread.",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 960.87,
+   "end": 971.81,
+   "text": " Do you ever feel like the English language limits what you can express about your art? Like there are certain emotions or concepts that just",
+   "speaker": "SPEAKER_00"
+  },
+  {
+   "start": 971.92,
+   "end": 974.32,
+   "text": " don't have an English equivalent?",
+   "speaker": "SPEAKER_00"
+  },
+  {
+   "start": 975.39,
+   "end": 986.04,
+   "text": " All the time. Every single day, really. There are these... these nuances. For example, when we talk about being part of a community, or the",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 986.31,
+   "end": 997.08,
+   "text": " way we relate to the natural world, English often uses very individualistic terms. It's very 'I did this' or 'this is mine'. But Lakota is",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 997.25,
+   "end": 1008.27,
+   "text": " so much more about 'we' and 'us' and how we are part of a larger whole. When I'm making something, the feeling is often one",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 1008.5,
+   "end": 1019.45,
+   "text": " of... of being a small part of a very large, very beautiful web. English struggles to capture that feeling of being simultaneously small and essential.",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 1019.5,
+   "end": 1025.87,
+   "text": " It's hard to find the right words in English to express that kind of belonging.",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 1026.5,
+   "end": 1033.91,
+   "text": " That's a profound distinction. It's almost as if the language itself shapes the worldview of the artist.",
+   "speaker": "SPEAKER_00"
+  },
+  {
+   "start": 1034.48,
+   "end": 1045.13,
+   "text": " It does. It absolutely does. The way we speak dictates how we see. If I only spoke English, I might start to see the world",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 1045.32,
+   "end": 1055.88,
+   "text": " in a more... fragmented way. But because I have Lakota, I'm constantly being pulled back to that sense of wholeness. It's a gift, really. Even",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 1056.06,
+   "end": 1061.75,
+   "text": " when it's hard, even when the translation is a struggle, it's a gift.",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 1062.16,
+   "end": 1073.15,
+   "text": " I think we've covered a lot of ground today. I want to thank you so much for your time and for sharing these insights into",
+   "speaker": "SPEAKER_00"
+  },
+  {
+   "start": 1073.35,
+   "end": 1077.46,
+   "text": " your work and your language. It's been truly fascinating.",
+   "speaker": "SPEAKER_00"
+  },
+  {
+   "start": 1077.96,
+   "end": 1087.56,
+   "text": " Thank you. It was nice to talk about it. Sometimes it's good to just... sit and think about these things out loud.",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 1088.14,
+   "end": 1091.86,
+   "text": " Absolutely. Thank you again. Have a wonderful day.",
+   "speaker": "SPEAKER_00"
+  },
+  {
+   "start": 1093.09,
+   "end": 1094.98,
+   "text": " You too. Thank you.",
+   "speaker": "SPEAKER_01"
+  }
+ ]
+}

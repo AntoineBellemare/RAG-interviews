@@ -1,0 +1,642 @@
+{
+ "note": "Synthetic interview generated for software testing. Fictional speakers and content, not research data.",
+ "language": "en",
+ "segments": [
+  {
+   "start": 1.0,
+   "end": 11.96,
+   "text": " Okay, um, thank you both for coming in today. Before we start, I just want to remind you that this is being recorded for the",
+   "speaker": "SPEAKER_02"
+  },
+  {
+   "start": 12.2,
+   "end": 19.78,
+   "text": " research project on Lakota linguistics, and you both gave consent earlier. Is that still okay with you?",
+   "speaker": "SPEAKER_02"
+  },
+  {
+   "start": 21.07,
+   "end": 23.57,
+   "text": " Yes, that's fine. We're ready.",
+   "speaker": "SPEAKER_00"
+  },
+  {
+   "start": 24.46,
+   "end": 25.95,
+   "text": " Mm-hmm. All good.",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 26.56,
+   "end": 37.29,
+   "text": " Great. So, I wanted to talk to you both about how Lakota is used at home. P1, you're a parent, so, uh, how do you",
+   "speaker": "SPEAKER_02"
+  },
+  {
+   "start": 37.39,
+   "end": 40.87,
+   "text": " approach teaching the language to your kids?",
+   "speaker": "SPEAKER_02"
+  },
+  {
+   "start": 41.55,
+   "end": 52.53,
+   "text": " Well, it's... it's not like a formal class, you know? We don't sit down with books. It's more just, um, we try to weave it",
+   "speaker": "SPEAKER_00"
+  },
+  {
+   "start": 52.74,
+   "end": 63.7,
+   "text": " in. Like, when we're eating or getting ready for bed. I try to use the words when I can, but it's... it's hard to keep",
+   "speaker": "SPEAKER_00"
+  },
+  {
+   "start": 63.98,
+   "end": 65.24,
+   "text": " it consistent.",
+   "speaker": "SPEAKER_00"
+  },
+  {
+   "start": 65.87,
+   "end": 69.32,
+   "text": " It is hard. Especially with the school stuff.",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 69.89,
+   "end": 74.23,
+   "text": " What do you mean by the school stuff, P2?",
+   "speaker": "SPEAKER_02"
+  },
+  {
+   "start": 75.32,
+   "end": 85.9,
+   "text": " Well, my grandkids, they go to this program, and they... they spell things so differently. Like, when I was a girl, my grandmother, she taught",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 86.05,
+   "end": 96.95,
+   "text": " me, and the way we wrote it down, it was... it was more intuitive, I guess? But the kids, they have these specific rules they",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 97.06,
+   "end": 99.68,
+   "text": " have to follow in their worksheets.",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 100.88,
+   "end": 111.84,
+   "text": " Right. And it's frustrating because sometimes they'll say a word correctly, but then they'll write it out and it looks... well, it doesn't look like",
+   "speaker": "SPEAKER_00"
+  },
+  {
+   "start": 111.94,
+   "end": 117.55,
+   "text": " what I was taught. It's like two different versions of the same language.",
+   "speaker": "SPEAKER_00"
+  },
+  {
+   "start": 118.48,
+   "end": 125.96,
+   "text": " Can you give me an example of a word where the spelling or the usage feels different?",
+   "speaker": "SPEAKER_02"
+  },
+  {
+   "start": 127.25,
+   "end": 138.0,
+   "text": " Um, let's see. Maybe with greetings. Like, we always say hau to the boys, right? But the way they're taught to write it in the",
+   "speaker": "SPEAKER_00"
+  },
+  {
+   "start": 138.08,
+   "end": 141.13,
+   "text": " modules... it's very strict about the vowels.",
+   "speaker": "SPEAKER_00"
+  },
+  {
+   "start": 141.57,
+   "end": 152.35,
+   "text": " And the pronunciation! Sometimes they're so focused on the spelling in the books that they lose that, you know, that natural flow of the sound.",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 152.55,
+   "end": 156.94,
+   "text": " When we say hau, it's just... it's a feeling, too.",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 157.8,
+   "end": 159.67,
+   "text": " That's interesting. You mentioned",
+   "speaker": "SPEAKER_02"
+  },
+  {
+   "start": 160.5,
+   "end": 171.06,
+   "text": " Wait, let me finish. We also do a lot of mixing. Like, I'll say, 'Go put on your shoes, we need to go to the",
+   "speaker": "SPEAKER_00"
+  },
+  {
+   "start": 171.3,
+   "end": 177.58,
+   "text": " tiyospaye,' or something like that. I don't always say the whole sentence in Lakota.",
+   "speaker": "SPEAKER_00"
+  },
+  {
+   "start": 178.1,
+   "end": 183.92,
+   "text": " Do you feel like mixing English and Lakota helps or hinders them learning?",
+   "speaker": "SPEAKER_02"
+  },
+  {
+   "start": 184.67,
+   "end": 195.21,
+   "text": " I think... um, I think it's a bridge? If I only spoke Lakota, they might just tune me out because they don't understand the context.",
+   "speaker": "SPEAKER_00"
+  },
+  {
+   "start": 195.29,
+   "end": 206.04,
+   "text": " But if I use the Lakota word for the important thing, like tiyospaye, it sticks. They know that word means our extended family, our people,",
+   "speaker": "SPEAKER_00"
+  },
+  {
+   "start": 206.19,
+   "end": 207.36,
+   "text": " our connection.",
+   "speaker": "SPEAKER_00"
+  },
+  {
+   "start": 208.32,
+   "end": 208.98,
+   "text": " Mm-hmm.",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 210.24,
+   "end": 221.18,
+   "text": " It's a big concept, tiyospaye. It's not just 'family' like in English. It's much bigger than that. It's the whole group, the relatives, the way",
+   "speaker": "SPEAKER_00"
+  },
+  {
+   "start": 221.23,
+   "end": 223.27,
+   "text": " we all belong together.",
+   "speaker": "SPEAKER_00"
+  },
+  {
+   "start": 224.09,
+   "end": 229.32,
+   "text": " Is that a word you use frequently when talking to the children?",
+   "speaker": "SPEAKER_02"
+  },
+  {
+   "start": 230.22,
+   "end": 241.08,
+   "text": " All the time. We talk about our tiyospaye when we're planning gatherings or just talking about who's coming over. It helps them understand who they",
+   "speaker": "SPEAKER_00"
+  },
+  {
+   "start": 241.16,
+   "end": 243.77,
+   "text": " are in relation to everyone else.",
+   "speaker": "SPEAKER_00"
+  },
+  {
+   "start": 244.51,
+   "end": 248.94,
+   "text": " P2, did you learn these kinship terms the same way?",
+   "speaker": "SPEAKER_02"
+  },
+  {
+   "start": 250.11,
+   "end": 260.84,
+   "text": " Oh, much more through... through listening. I didn't have a classroom. I just heard my aunts and uncles using the terms. You don't just say",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 261.02,
+   "end": 271.56,
+   "text": " 'auntie,' you use the specific word depending on if she's your father's sister or your mother's sister. It's very specific. It teaches you where you",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 271.71,
+   "end": 272.56,
+   "text": " stand.",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 273.26,
+   "end": 278.29,
+   "text": " That sounds like it creates a very clear map of relationships.",
+   "speaker": "SPEAKER_02"
+  },
+  {
+   "start": 278.74,
+   "end": 280.76,
+   "text": " Exactly. It's a map.",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 281.83,
+   "end": 292.35,
+   "text": " P2, you mentioned earlier that you remember stories from when you were a child. Did those stories include specific Lakota words that stayed with you?",
+   "speaker": "SPEAKER_02"
+  },
+  {
+   "start": 293.36,
+   "end": 304.13,
+   "text": " Yes, lots. My grandmother, she used to tell us stories at night. And she would talk about the stars. She used the word wichahpi for",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 304.4,
+   "end": 309.18,
+   "text": " the stars. She'd point up and say, 'Look at the wichahpi.'",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 310.0,
+   "end": 315.56,
+   "text": " How did she pronounce wichahpi? Was it difficult for you to learn?",
+   "speaker": "SPEAKER_02"
+  },
+  {
+   "start": 316.16,
+   "end": 326.84,
+   "text": " No, it wasn't difficult because I heard it every night. The way the c sounds, and that little breath at the end... it's beautiful. It's",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 326.94,
+   "end": 334.2,
+   "text": " not just a word for a thing in the sky, it's... it's part of the story.",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 334.69,
+   "end": 345.33,
+   "text": " I remember her telling those stories. She also used to teach them the color words. Like, if we were looking at the grass or the",
+   "speaker": "SPEAKER_00"
+  },
+  {
+   "start": 345.41,
+   "end": 346.03,
+   "text": " sky.",
+   "speaker": "SPEAKER_00"
+  },
+  {
+   "start": 347.08,
+   "end": 350.95,
+   "text": " Could you tell me some of those color words?",
+   "speaker": "SPEAKER_02"
+  },
+  {
+   "start": 351.4,
+   "end": 362.39,
+   "text": " Um, let's see. She'd say tatanka for... no, wait, that's not right. She'd say... um... she'd use the words for red and blue. Like, when",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 362.53,
+   "end": 373.11,
+   "text": " we saw the sky, she'd use the word for blue. I can't quite remember the exact spelling right now, but the sound was always so",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 373.17,
+   "end": 374.08,
+   "text": " clear.",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 375.33,
+   "end": 386.31,
+   "text": " She used to make us point to things. 'What color is this?' and we'd try to answer in Lakota. Even if we just said the",
+   "speaker": "SPEAKER_00"
+  },
+  {
+   "start": 386.43,
+   "end": 387.47,
+   "text": " one word.",
+   "speaker": "SPEAKER_00"
+  },
+  {
+   "start": 388.0,
+   "end": 391.52,
+   "text": " So, the learning was very visual and auditory?",
+   "speaker": "SPEAKER_02"
+  },
+  {
+   "start": 392.02,
+   "end": 402.76,
+   "text": " Yes. Very much so. It wasn't about writing it down on a piece of paper. It was about seeing the color and saying the word.",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 403.62,
+   "end": 410.14,
+   "text": " How does that compare to how the children are learning now, with the school materials?",
+   "speaker": "SPEAKER_02"
+  },
+  {
+   "start": 411.38,
+   "end": 422.16,
+   "text": " It's much more... analytical? They are learning the mechanics of it. The grammar, the way the words are built. Which is good, I suppose. They",
+   "speaker": "SPEAKER_00"
+  },
+  {
+   "start": 422.4,
+   "end": 433.0,
+   "text": " need that to be able to read and write. But sometimes I feel like they lose the... the connection to the thing itself because they're",
+   "speaker": "SPEAKER_00"
+  },
+  {
+   "start": 433.3,
+   "end": 437.14,
+   "text": " so worried about the spelling or the conjugation.",
+   "speaker": "SPEAKER_00"
+  },
+  {
+   "start": 438.26,
+   "end": 445.49,
+   "text": " Can you give an example of a word where the 'mechanics' might get in the way?",
+   "speaker": "SPEAKER_02"
+  },
+  {
+   "start": 446.56,
+   "end": 457.33,
+   "text": " Um, maybe with everyday words. Like, when we're just saying hello or asking if someone is hungry. If a child is thinking, 'Wait, is it",
+   "speaker": "SPEAKER_00"
+  },
+  {
+   "start": 457.41,
+   "end": 465.86,
+   "text": " spelled this way or that way?' they aren't really *speaking*. They're translating in their head. And that's a big hurdle.",
+   "speaker": "SPEAKER_00"
+  },
+  {
+   "start": 466.92,
+   "end": 472.33,
+   "text": " Right. It's a wall. A wall between the thought and the word.",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 472.76,
+   "end": 483.68,
+   "text": " That's a powerful way to put it. P1, do you find yourself correcting them when they use a word 'incorrectly' according to the school's rules?",
+   "speaker": "SPEAKER_02"
+  },
+  {
+   "start": 484.93,
+   "end": 495.65,
+   "text": " Sometimes. But I try not to. If I say, 'No, that's wrong, the book says...' then they just get discouraged. I'd rather they just say",
+   "speaker": "SPEAKER_00"
+  },
+  {
+   "start": 495.85,
+   "end": 506.3,
+   "text": " the word and feel the meaning. If they say hau and it's slightly off, I don't care. I just want them to say it.",
+   "speaker": "SPEAKER_00"
+  },
+  {
+   "start": 507.03,
+   "end": 511.8,
+   "text": " I agree. You can't teach a heart through a spelling test.",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 512.32,
+   "end": 522.94,
+   "text": " Mm-hmm. Let's talk more about those everyday words. You mentioned hau earlier. Are there other greetings or common phrases you use to keep the language",
+   "speaker": "SPEAKER_02"
+  },
+  {
+   "start": 523.14,
+   "end": 525.33,
+   "text": " alive in the house?",
+   "speaker": "SPEAKER_02"
+  },
+  {
+   "start": 526.01,
+   "end": 536.76,
+   "text": " We use... um... we use phrases for eating. Like, when it's time to sit down. And we use words for different parts of the day.",
+   "speaker": "SPEAKER_00"
+  },
+  {
+   "start": 536.88,
+   "end": 546.08,
+   "text": " It's the little things. It's not about big speeches. It's just... 'Did you sleep well?' or 'Are you hungry?' in Lakota.",
+   "speaker": "SPEAKER_00"
+  },
+  {
+   "start": 547.13,
+   "end": 557.79,
+   "text": " And we try to use the names for things around the house too. Like the water, or the food. Even if we mix it with",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 557.94,
+   "end": 562.51,
+   "text": " English. 'Pass me the...' um... the water, but in Lakota.",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 563.87,
+   "end": 569.62,
+   "text": " Does the children's ability to understand these mixed sentences seem to be growing?",
+   "speaker": "SPEAKER_02"
+  },
+  {
+   "start": 570.89,
+   "end": 581.54,
+   "text": " Oh, definitely. They're at that age where they're picking up on the patterns. They'll start adding Lakota words into their English sentences without me even",
+   "speaker": "SPEAKER_00"
+  },
+  {
+   "start": 581.77,
+   "end": 591.84,
+   "text": " prompting them. They'll say something like, 'Mom, can I have some... um... food?' and they'll try to use the Lakota word for food.",
+   "speaker": "SPEAKER_00"
+  },
+  {
+   "start": 592.6,
+   "end": 598.97,
+   "text": " It makes me so happy to hear. It's like... it's like seeing a seed sprout.",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 599.82,
+   "end": 606.85,
+   "text": " What about the pronunciation? Do they struggle with the specific sounds that are unique to Lakota?",
+   "speaker": "SPEAKER_02"
+  },
+  {
+   "start": 608.02,
+   "end": 618.75,
+   "text": " A little bit. The glottal stops and the different 'l' or 'n' sounds... they can be tricky. Sometimes they sound a bit... well, a bit",
+   "speaker": "SPEAKER_00"
+  },
+  {
+   "start": 619.01,
+   "end": 624.15,
+   "text": " English when they say them. But they're trying. And that's what matters.",
+   "speaker": "SPEAKER_00"
+  },
+  {
+   "start": 624.86,
+   "end": 631.23,
+   "text": " It takes time. You can't rush the tongue to learn a new way of moving.",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 632.19,
+   "end": 642.75,
+   "text": " That's a lovely metaphor. P2, when you think about the word wichahpi, or the way you learned about the stars, do you feel that the",
+   "speaker": "SPEAKER_02"
+  },
+  {
+   "start": 642.93,
+   "end": 648.44,
+   "text": " modern way of learning—the school way—is missing that spiritual or emotional connection?",
+   "speaker": "SPEAKER_02"
+  },
+  {
+   "start": 649.9,
+   "end": 660.66,
+   "text": " I think... I think it's different. It's not necessarily 'missing' it, but it's a different kind of learning. The school is teaching the structure. But",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 660.75,
+   "end": 671.38,
+   "text": " the structure doesn't always carry the... the soul of the word. When I say wichahpi, I'm thinking of my grandmother's voice and the dark sky.",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 671.63,
+   "end": 674.26,
+   "text": " A textbook can't give you that.",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 674.95,
+   "end": 685.72,
+   "text": " And that's why we try to do what we do at home. To bridge that gap. To take the words from the books and put",
+   "speaker": "SPEAKER_00"
+  },
+  {
+   "start": 685.9,
+   "end": 689.89,
+   "text": " them back into the... the life of the family.",
+   "speaker": "SPEAKER_00"
+  },
+  {
+   "start": 690.97,
+   "end": 695.24,
+   "text": " So, you're essentially acting as the cultural translators for them?",
+   "speaker": "SPEAKER_02"
+  },
+  {
+   "start": 695.99,
+   "end": 701.66,
+   "text": " I suppose so. We're taking the formal language and making it... living language.",
+   "speaker": "SPEAKER_00"
+  },
+  {
+   "start": 702.83,
+   "end": 713.53,
+   "text": " Is there a specific word that you've found particularly difficult to teach, or one that seems to have a lot of depth that's hard to",
+   "speaker": "SPEAKER_02"
+  },
+  {
+   "start": 713.6,
+   "end": 714.31,
+   "text": " convey?",
+   "speaker": "SPEAKER_02"
+  },
+  {
+   "start": 714.97,
+   "end": 725.66,
+   "text": " Um, maybe terms related to... to being a person. Like, the way we describe our character or our responsibilities. There aren't always direct translations in",
+   "speaker": "SPEAKER_00"
+  },
+  {
+   "start": 725.89,
+   "end": 729.1,
+   "text": " English that capture the weight of it.",
+   "speaker": "SPEAKER_00"
+  },
+  {
+   "start": 729.91,
+   "end": 740.64,
+   "text": " Yes. English is very... it's very direct. It's very 'I am this' or 'I am that.' Lakota is more about... how you are in relation",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 740.73,
+   "end": 743.27,
+   "text": " to the world around you.",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 744.54,
+   "end": 749.01,
+   "text": " Which brings us back to tiyospaye. That sense of relation.",
+   "speaker": "SPEAKER_02"
+  },
+  {
+   "start": 749.57,
+   "end": 755.11,
+   "text": " Exactly. It's all connected. The words, the people, the stars... the wichahpi.",
+   "speaker": "SPEAKER_00"
+  },
+  {
+   "start": 756.41,
+   "end": 762.05,
+   "text": " It sounds like a very holistic approach to language, even if it's unintentional.",
+   "speaker": "SPEAKER_02"
+  },
+  {
+   "start": 762.81,
+   "end": 769.93,
+   "text": " It has to be. It's not just a tool for talking. It's how we see everything.",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 771.05,
+   "end": 781.9,
+   "text": " I see. Well, we are almost out of time. I want to thank you both so much for sharing your experiences with me. It's been",
+   "speaker": "SPEAKER_02"
+  },
+  {
+   "start": 782.0,
+   "end": 784.68,
+   "text": " very helpful for our research.",
+   "speaker": "SPEAKER_02"
+  },
+  {
+   "start": 785.63,
+   "end": 787.74,
+   "text": " Thank you for listening.",
+   "speaker": "SPEAKER_00"
+  },
+  {
+   "start": 788.65,
+   "end": 790.49,
+   "text": " You're welcome. Thank you.",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 791.57,
+   "end": 794.2,
+   "text": " Thank you. Have a wonderful afternoon.",
+   "speaker": "SPEAKER_02"
+  }
+ ]
+}

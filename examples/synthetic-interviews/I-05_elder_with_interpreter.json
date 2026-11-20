@@ -1,0 +1,486 @@
+{
+ "note": "Synthetic interview generated for software testing. Fictional speakers and content, not research data.",
+ "language": "en",
+ "segments": [
+  {
+   "start": 1.0,
+   "end": 12.0,
+   "text": " Okay, um, good morning. Thank you for coming in. Before we start, I just want to remind you that this is being recorded for the",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 12.21,
+   "end": 19.32,
+   "text": " research project on Lakota linguistics. Is it okay if we proceed with the consent you signed?",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 19.97,
+   "end": 23.82,
+   "text": " Yeah, they're all set. We're good to go.",
+   "speaker": "SPEAKER_00"
+  },
+  {
+   "start": 24.57,
+   "end": 26.24,
+   "text": " [speaks in Lakota]",
+   "speaker": "SPEAKER_02"
+  },
+  {
+   "start": 27.41,
+   "end": 31.25,
+   "text": " He says, uh, yes, he remembers. He's ready.",
+   "speaker": "SPEAKER_00"
+  },
+  {
+   "start": 32.14,
+   "end": 42.91,
+   "text": " Great. So, um, to start off, I wanted to talk about symbols and... well, words that represent them. Like, the directions. The four directions. I've",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 43.14,
+   "end": 52.48,
+   "text": " seen different lists in books about which colors go with which direction. Is there a... um, a standard way to say it?",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 52.97,
+   "end": 54.74,
+   "text": " [speaks in Lakota]",
+   "speaker": "SPEAKER_02"
+  },
+  {
+   "start": 55.45,
+   "end": 66.02,
+   "text": " He's saying there isn't one. You know, people think there's one big book that says 'this is the color for the North,' but it's not",
+   "speaker": "SPEAKER_00"
+  },
+  {
+   "start": 66.1,
+   "end": 71.69,
+   "text": " like that. It depends on the family, the camp, the... the lineage.",
+   "speaker": "SPEAKER_00"
+  },
+  {
+   "start": 72.93,
+   "end": 79.14,
+   "text": " So, it's more of a... a localized thing? Not a mistake, just... different traditions?",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 79.57,
+   "end": 81.36,
+   "text": " [speaks in Lakota]",
+   "speaker": "SPEAKER_02"
+  },
+  {
+   "start": 82.66,
+   "end": 93.21,
+   "text": " Right. It's like... if you go to one family, they might say the East is red, but another group might say something else. It's not",
+   "speaker": "SPEAKER_00"
+  },
+  {
+   "start": 93.46,
+   "end": 104.3,
+   "text": " wrong, it's just how they were taught. You can't just make one list and say 'this is the Lakota way' because it ignores all the",
+   "speaker": "SPEAKER_00"
+  },
+  {
+   "start": 104.56,
+   "end": 105.73,
+   "text": " other ways.",
+   "speaker": "SPEAKER_00"
+  },
+  {
+   "start": 106.66,
+   "end": 111.88,
+   "text": " Mm-hmm. That makes sense. It's more about the oral tradition being... varied.",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 112.69,
+   "end": 114.4,
+   "text": " [speaks in Lakota]",
+   "speaker": "SPEAKER_02"
+  },
+  {
+   "start": 114.9,
+   "end": 125.87,
+   "text": " Yeah, and when you see it in those, um, linguistics textbooks, they try to fix it. They try to make it look clean. But it's",
+   "speaker": "SPEAKER_00"
+  },
+  {
+   "start": 126.06,
+   "end": 128.93,
+   "text": " messy. It's supposed to be messy.",
+   "speaker": "SPEAKER_00"
+  },
+  {
+   "start": 129.57,
+   "end": 140.31,
+   "text": " Right. Moving on to another term... I wanted to ask about the Black Hills. In English, we call them the Black Hills. But I've heard",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 140.45,
+   "end": 145.5,
+   "text": " the term He Sapa used. Could you tell me about that?",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 146.56,
+   "end": 148.37,
+   "text": " [speaks in Lakota]",
+   "speaker": "SPEAKER_02"
+  },
+  {
+   "start": 149.56,
+   "end": 160.36,
+   "text": " He's talking about He Sapa. The English name, 'Black Hills,' it's just... it's very literal. It's a description of the color of the trees or",
+   "speaker": "SPEAKER_00"
+  },
+  {
+   "start": 160.65,
+   "end": 165.57,
+   "text": " the rocks, I guess. But He Sapa, it carries more weight.",
+   "speaker": "SPEAKER_00"
+  },
+  {
+   "start": 166.84,
+   "end": 171.89,
+   "text": " How so? In terms of the... the meaning or the spelling?",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 172.6,
+   "end": 174.2,
+   "text": " [speaks in Lakota]",
+   "speaker": "SPEAKER_02"
+  },
+  {
+   "start": 174.76,
+   "end": 185.33,
+   "text": " Well, it's not just 'black hills.' It's a place that is... it's a place that is alive. When you say He Sapa, you're not just",
+   "speaker": "SPEAKER_00"
+  },
+  {
+   "start": 185.4,
+   "end": 195.96,
+   "text": " talking about geography. You're talking about a presence. The English name is just... it's like looking at a map. The Lakota name is like... well,",
+   "speaker": "SPEAKER_00"
+  },
+  {
+   "start": 196.23,
+   "end": 197.58,
+   "text": " it's different.",
+   "speaker": "SPEAKER_00"
+  },
+  {
+   "start": 198.36,
+   "end": 203.07,
+   "text": " I see. So the English version is more, um, superficial?",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 204.0,
+   "end": 205.54,
+   "text": " [speaks in Lakota]",
+   "speaker": "SPEAKER_02"
+  },
+  {
+   "start": 206.15,
+   "end": 217.0,
+   "text": " Exactly. It's a surface description. Like if you called a person 'Tall Man.' It's true, but it doesn't tell you who they are. He Sapa",
+   "speaker": "SPEAKER_00"
+  },
+  {
+   "start": 217.2,
+   "end": 222.02,
+   "text": " is... it's the name of the heart of things for us.",
+   "speaker": "SPEAKER_00"
+  },
+  {
+   "start": 222.68,
+   "end": 233.54,
+   "text": " Mm-hmm. That's a powerful distinction. Um, let's talk about another word. I've come across the word wakan in many texts. It's often translated as 'holy.'",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 233.76,
+   "end": 237.12,
+   "text": " Do you feel that's... a good translation?",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 237.66,
+   "end": 239.01,
+   "text": " [speaks in Lakota]",
+   "speaker": "SPEAKER_02"
+  },
+  {
+   "start": 240.44,
+   "end": 251.3,
+   "text": " No. He says 'holy' is a very poor word for it. It's too... it's too narrow. In English, 'holy' makes you think of a church,",
+   "speaker": "SPEAKER_00"
+  },
+  {
+   "start": 251.59,
+   "end": 258.38,
+   "text": " or something set apart in a very specific, religious way. Like, you can't touch it.",
+   "speaker": "SPEAKER_00"
+  },
+  {
+   "start": 259.36,
+   "end": 263.27,
+   "text": " Right. It has a very specific... ecclesiastical connotation.",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 263.82,
+   "end": 265.58,
+   "text": " [speaks in Lakota]",
+   "speaker": "SPEAKER_02"
+  },
+  {
+   "start": 266.27,
+   "end": 277.06,
+   "text": " Yeah. wakan is about... it's about power. It's about something that is mysterious, something that is beyond human understanding, something that is... well, it's an",
+   "speaker": "SPEAKER_00"
+  },
+  {
+   "start": 277.35,
+   "end": 284.48,
+   "text": " energy. It's not just 'good' or 'churchy.' It's something that can be overwhelming. It's a weight.",
+   "speaker": "SPEAKER_00"
+  },
+  {
+   "start": 285.26,
+   "end": 292.22,
+   "text": " So it's more about the... the inherent nature of the thing, rather than its moral status?",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 292.98,
+   "end": 294.5,
+   "text": " [speaks in Lakota]",
+   "speaker": "SPEAKER_02"
+  },
+  {
+   "start": 295.89,
+   "end": 306.67,
+   "text": " Yes. And when people use 'holy,' they miss the... the awe. They miss the fear, maybe? Not scary-fear, but the kind of fear you feel",
+   "speaker": "SPEAKER_00"
+  },
+  {
+   "start": 306.88,
+   "end": 311.17,
+   "text": " when you stand near a huge thunderstorm. That's wakan.",
+   "speaker": "SPEAKER_00"
+  },
+  {
+   "start": 311.7,
+   "end": 317.37,
+   "text": " That's a really helpful way to put it. The... the scale of it.",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 318.73,
+   "end": 320.34,
+   "text": " [speaks in Lakota]",
+   "speaker": "SPEAKER_02"
+  },
+  {
+   "start": 320.91,
+   "end": 331.7,
+   "text": " He's saying that when you translate a word like that, you lose the... the soul of it. You're just swapping one label for another, but",
+   "speaker": "SPEAKER_00"
+  },
+  {
+   "start": 331.86,
+   "end": 336.04,
+   "text": " the label doesn't fit the shape of the thing.",
+   "speaker": "SPEAKER_00"
+  },
+  {
+   "start": 336.62,
+   "end": 347.27,
+   "text": " Which brings me to something else. I've noticed that during these... um, these sessions, when you're interpreting, something seems to get lost. Not just the",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 347.47,
+   "end": 351.03,
+   "text": " meaning, but the... the way things are said.",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 351.99,
+   "end": 353.65,
+   "text": " [speaks in Lakota]",
+   "speaker": "SPEAKER_02"
+  },
+  {
+   "start": 354.52,
+   "end": 365.05,
+   "text": " He's talking about the difficulty. It's hard. It's not just translating words. It's... it's trying to catch a bird in a net. You get the",
+   "speaker": "SPEAKER_00"
+  },
+  {
+   "start": 365.33,
+   "end": 369.49,
+   "text": " bird, but you lose the... the flight of it.",
+   "speaker": "SPEAKER_00"
+  },
+  {
+   "start": 370.45,
+   "end": 376.27,
+   "text": " That's a beautiful metaphor. Could you elaborate on that? What specifically is lost?",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 377.37,
+   "end": 379.05,
+   "text": " [speaks in Lakota]",
+   "speaker": "SPEAKER_02"
+  },
+  {
+   "start": 380.05,
+   "end": 390.83,
+   "text": " The humor. The tone. The way a person's voice goes up at the end of a sentence when they're teasing. Or the way they pause...",
+   "speaker": "SPEAKER_00"
+  },
+  {
+   "start": 390.9,
+   "end": 401.61,
+   "text": " you know, for emphasis. When I translate into English, I have to be so... so careful to be 'correct' that I end up sounding like",
+   "speaker": "SPEAKER_00"
+  },
+  {
+   "start": 401.74,
+   "end": 405.62,
+   "text": " a... like a robot. I lose the joke.",
+   "speaker": "SPEAKER_00"
+  },
+  {
+   "start": 406.18,
+   "end": 412.27,
+   "text": " So the... the emotional nuance and the humor are the first things to go?",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 412.76,
+   "end": 414.43,
+   "text": " [speaks in Lakota]",
+   "speaker": "SPEAKER_02"
+  },
+  {
+   "start": 415.4,
+   "end": 425.98,
+   "text": " Exactly. He'll say something funny, something very... very dry and witty in Lakota, and I'll say the English equivalent, and everyone just sits there. They",
+   "speaker": "SPEAKER_00"
+  },
+  {
+   "start": 426.15,
+   "end": 432.17,
+   "text": " don't laugh. Because the... the 'flavor' isn't there. The English is too flat.",
+   "speaker": "SPEAKER_00"
+  },
+  {
+   "start": 433.36,
+   "end": 439.77,
+   "text": " Right. It's like the... the prosody, the rhythm of the speech, is stripped away.",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 440.4,
+   "end": 442.11,
+   "text": " [speaks in Lakota]",
+   "speaker": "SPEAKER_02"
+  },
+  {
+   "start": 442.75,
+   "end": 453.63,
+   "text": " Yeah. And it's not just jokes. It's the... the respect. If he says something in a certain way to show he's being humble, and I",
+   "speaker": "SPEAKER_00"
+  },
+  {
+   "start": 453.87,
+   "end": 460.88,
+   "text": " just translate the literal words, it sounds like he's just stating facts. The humility... it disappears.",
+   "speaker": "SPEAKER_00"
+  },
+  {
+   "start": 461.89,
+   "end": 469.54,
+   "text": " So the interpreter has to do more than just translate words; they have to translate... the person?",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 470.41,
+   "end": 472.05,
+   "text": " [speaks in Lakota]",
+   "speaker": "SPEAKER_02"
+  },
+  {
+   "start": 473.29,
+   "end": 483.96,
+   "text": " He says, 'Yes, but it is almost impossible.' You can try, but you're always going to be... um, you're always going to be a little",
+   "speaker": "SPEAKER_00"
+  },
+  {
+   "start": 484.08,
+   "end": 488.36,
+   "text": " bit behind. You're always losing a piece of the truth.",
+   "speaker": "SPEAKER_00"
+  },
+  {
+   "start": 489.46,
+   "end": 498.33,
+   "text": " That's a very profound observation. I think it really highlights the challenges of linguistic research and... well, translation in general.",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 498.97,
+   "end": 500.47,
+   "text": " [speaks in Lakota]",
+   "speaker": "SPEAKER_02"
+  },
+  {
+   "start": 501.04,
+   "end": 510.6,
+   "text": " He's saying that if you want to truly understand, you can't just read the books. You have to listen to the people.",
+   "speaker": "SPEAKER_00"
+  },
+  {
+   "start": 511.63,
+   "end": 521.57,
+   "text": " I couldn't agree more. Um, well, I think we've covered a lot of ground here. I want to be respectful of your time.",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 522.51,
+   "end": 524.33,
+   "text": " [speaks in Lakota]",
+   "speaker": "SPEAKER_02"
+  },
+  {
+   "start": 525.2,
+   "end": 529.46,
+   "text": " He says he's done. It was good to talk.",
+   "speaker": "SPEAKER_00"
+  },
+  {
+   "start": 529.95,
+   "end": 540.48,
+   "text": " Thank you both so much. This has been incredibly helpful for our study. Thank you for your time and for sharing your knowledge with us.",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 541.63,
+   "end": 543.84,
+   "text": " No problem. Thank you.",
+   "speaker": "SPEAKER_00"
+  }
+ ]
+}

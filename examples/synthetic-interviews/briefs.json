@@ -1,0 +1,58 @@
+[
+  {
+    "file": "I-01_elder_first_language",
+    "speakers": ["INT", "P1"],
+    "minutes": 16,
+    "spelling": "plain",
+    "brief": "P1 is an elder who grew up speaking Lakota at home before learning English at school. Topics: learning words from grandparents (uŋčí, tȟuŋkášila); how Wakȟáŋ Tȟáŋka is translated as Great Spirit or Great Mystery and why neither English phrase feels complete to them; what mitákuye oyás'iŋ (all my relatives) means to them as a phrase; sounds English lacks, such as the ȟ sound and the glottal stop; being told not to speak Lakota at school."
+  },
+  {
+    "file": "I-02_school_language_teacher",
+    "speakers": ["INT", "P1"],
+    "minutes": 18,
+    "spelling": "diacritics",
+    "brief": "P1 teaches Lakota at a school. Topics: competing writing systems (older Buechel-style spellings, the newer standard orthography with ȟ, ǧ, č, ŋ, popular spellings without marks); teaching colour words (sápa black, lúta red, zí yellow, ská white, tȟó blue or green) and the four directions (wiyóȟpeyata west, wazíyata north, wiyóȟiyaŋpata east, itókaǧata south); students who see three spellings of one word on signs, websites and textbooks; whether marks help or discourage learners."
+  },
+  {
+    "file": "I-03_siblings_family_words",
+    "speakers": ["INT", "P1", "P2"],
+    "minutes": 17,
+    "spelling": "plain",
+    "brief": "P1 and P2 are siblings interviewed together. Topics: family and kinship words used every day (uŋčí, tȟuŋkášila, thiyóšpaye for the extended family); the siblings disagree on spelling: P1 writes words without marks the way they learned on posters, P2 learned the standard orthography in college and prefers it; how the word Lakȟóta itself gets written; a story about labelling family photos."
+  },
+  {
+    "file": "I-04_beadwork_artist",
+    "speakers": ["INT", "P1"],
+    "minutes": 15,
+    "spelling": "asr",
+    "brief": "P1 is a beadwork and quill artist. Topics: giving artworks Lakota titles; the star word wičháȟpi and star designs in their work; colour words and how English colour names do not map one to one (tȟó covers blue and green); writing gallery labels and translations; choosing which words to put on public labels and which to keep in the family; the phrase mitákuye oyás'iŋ on a piece."
+  },
+  {
+    "file": "I-05_elder_with_interpreter",
+    "speakers": ["INT", "P1", "TR"],
+    "minutes": 18,
+    "spelling": "plain",
+    "brief": "P1 is an elder who answers mostly in Lakota; TR is a relative who interprets into English, sometimes adding their own comments. Write P1's turns as short English renderings in brackets, for example [speaks in Lakota], followed by TR's interpretation. Topics: the colours of the directions differ between families and no single list is correct; the name Ȟe Sápa for the Black Hills and how the English name differs; the word wakȟáŋ and why holy is a poor translation; how interpreting loses humour and tone."
+  },
+  {
+    "file": "I-06_young_adult_learner",
+    "speakers": ["INT", "P1"],
+    "minutes": 14,
+    "spelling": "asr",
+    "brief": "P1 is in their twenties and learning Lakota as a second language from relatives, online dictionaries and an app. Topics: pronunciation struggles; finding čhaŋnúŋpa spelled chanunpa or canunpa in different sources; feeling that wakȟáŋ translated as holy or sacred misses something; learning mitákuye oyás'iŋ before understanding each word; using Lakota words in texting without special characters."
+  },
+  {
+    "file": "I-07_community_archivist",
+    "speakers": ["INT", "P1"],
+    "minutes": 19,
+    "spelling": "diacritics",
+    "brief": "P1 works on a community language archive, transcribing old recordings. Topics: transcribing elders' speech from tapes; which orthography the archive chose and the debates it caused; recording several spellings of the same word in the catalogue so people can find it; the phrase Wakȟáŋ Tȟáŋka spelled at least four ways across archive documents; speech-recognition software mishearing Lakota words; who decides what gets archived publicly."
+  },
+  {
+    "file": "I-08_parent_and_grandparent",
+    "speakers": ["INT", "P1", "P2"],
+    "minutes": 16,
+    "spelling": "plain",
+    "brief": "P1 is a parent and P2 their own mother, interviewed together. Topics: passing words to the children at home; mixing Lakota and English in one sentence; kinship terms and the word thiyóšpaye; P2 remembers the star word wičháȟpi from night stories and the colour words; how the children's school spells words differently from how P2 learned; the greeting háu and everyday words."
+  }
+]

@@ -1,0 +1,570 @@
+{
+ "note": "Synthetic interview generated for software testing. Fictional speakers and content, not research data.",
+ "language": "en",
+ "segments": [
+  {
+   "start": 1.0,
+   "end": 11.91,
+   "text": " Alright, um, thanks for coming in today. Before we start, I just want to remind you that this is being recorded for the research project",
+   "speaker": "SPEAKER_00"
+  },
+  {
+   "start": 12.06,
+   "end": 16.95,
+   "text": " on Lakota linguistics, and you can stop at any time, okay?",
+   "speaker": "SPEAKER_00"
+  },
+  {
+   "start": 18.11,
+   "end": 20.44,
+   "text": " Yeah, that's fine. I'm ready.",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 21.09,
+   "end": 30.42,
+   "text": " Great. So, um, to start off, could you tell me a little bit about how you've been approaching your Lakota studies lately?",
+   "speaker": "SPEAKER_00"
+  },
+  {
+   "start": 31.32,
+   "end": 41.94,
+   "text": " Um, well, it's a bit of a mix, honestly. I've been talking to my auntie and my uncle, so they help me with the... you",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 42.0,
+   "end": 52.86,
+   "text": " know, the actual sounds of the words. But when I'm by myself, I use these online dictionaries and, uh, there's this app I downloaded on",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 53.1,
+   "end": 57.1,
+   "text": " my phone that I use mostly when I'm commuting.",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 57.91,
+   "end": 68.14,
+   "text": " Mm-hmm. And how is that going? Is it... is it easy to bridge that gap between talking to family and using the digital tools?",
+   "speaker": "SPEAKER_00"
+  },
+  {
+   "start": 69.1,
+   "end": 80.05,
+   "text": " It’s hard. It’s really hard. Especially with the pronunciation. Like, my auntie will say a word, and it sounds so... it's so fluid, you know?",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 80.15,
+   "end": 91.05,
+   "text": " But then I look at the app and I'm like, wait, how am I supposed to make that sound? The glottal stops or the, um,",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 91.32,
+   "end": 98.57,
+   "text": " the aspirated sounds, they're just not intuitive if you didn't grow up hearing them every day.",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 99.97,
+   "end": 108.02,
+   "text": " Right. Can you give me an example of a specific sound or word that’s been giving you trouble?",
+   "speaker": "SPEAKER_00"
+  },
+  {
+   "start": 109.09,
+   "end": 119.94,
+   "text": " Um, let me think. It's the... it's the way the c sounds compared to the 'k'. Sometimes I feel like I'm overcompensating and making it",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 120.07,
+   "end": 131.06,
+   "text": " too harsh, or I'm not hitting that... that specific click-like sound enough. It's frustrating because I know what I want to say, but the mouth",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 131.21,
+   "end": 134.05,
+   "text": " just doesn't... it won't do it.",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 134.97,
+   "end": 141.04,
+   "text": " I see. Does that difficulty extend to how you see the words written down?",
+   "speaker": "SPEAKER_00"
+  },
+  {
+   "start": 142.19,
+   "end": 153.12,
+   "text": " Oh, definitely. That's actually a huge thing for me. The spelling. Like, I was looking up the word for gun, you know, chanunpa. And I",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 153.22,
+   "end": 164.19,
+   "text": " saw it in one dictionary as channel pa, but then on this forum I was reading, someone spelled it channel pa. And then in another",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 164.38,
+   "end": 169.06,
+   "text": " old PDF, it was just... canunpa. No diacritics at all.",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 169.71,
+   "end": 174.24,
+   "text": " Mm-hmm. So you're seeing multiple variations for the same word.",
+   "speaker": "SPEAKER_00"
+  },
+  {
+   "start": 174.74,
+   "end": 185.32,
+   "text": " Exactly! And it makes me second-guess everything. I'm sitting there thinking, 'Wait, am I even looking at the right word?' Is it a different dialect?",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 185.39,
+   "end": 196.35,
+   "text": " Or is it just... you know, people being lazy with the keyboard? It makes it really difficult to build a consistent mental map of the",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 196.52,
+   "end": 197.13,
+   "text": " spelling.",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 197.77,
+   "end": 207.18,
+   "text": " That sounds quite confusing when you're trying to build a foundation. How do you decide which one is 'correct' when you're studying?",
+   "speaker": "SPEAKER_00"
+  },
+  {
+   "start": 208.04,
+   "end": 218.8,
+   "text": " I usually go with whatever my auntie uses when she's writing notes, but even then, she's... she's not always consistent. She'll write it one way",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 219.09,
+   "end": 229.62,
+   "text": " in a text and then a different way if she's writing it down on paper. I guess I just have to accept that there's a",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 229.78,
+   "end": 233.34,
+   "text": " bit of a... a chaos to it online.",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 234.24,
+   "end": 244.46,
+   "text": " Right. Moving on to the meaning of words, have you found that the translations provided in these apps or dictionaries feel accurate to you?",
+   "speaker": "SPEAKER_00"
+  },
+  {
+   "start": 245.21,
+   "end": 255.82,
+   "text": " That's a good question. Um, some are fine. Simple things like 'water' or 'bread' are easy. But then you get to the deeper words. Like,",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 256.11,
+   "end": 263.62,
+   "text": " take the word wa can. In almost every dictionary I use, it's translated as 'holy' or 'sacred'.",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 264.65,
+   "end": 267.88,
+   "text": " And does that feel... incomplete to you?",
+   "speaker": "SPEAKER_00"
+  },
+  {
+   "start": 268.82,
+   "end": 279.39,
+   "text": " Yeah. It feels like it misses something huge. When I hear my elders use walking, it's not just an adjective like 'holy' in English. It's",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 279.6,
+   "end": 290.46,
+   "text": " more like... it's a state of being, or a presence. It's more powerful than just a word you use to describe a church or something.",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 290.54,
+   "end": 297.53,
+   "text": " When the app just says 'sacred', it feels... flat. Like it's lost the weight of it.",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 298.75,
+   "end": 305.62,
+   "text": " So the English equivalent doesn't quite capture the nuance or the 'weight', as you put it.",
+   "speaker": "SPEAKER_00"
+  },
+  {
+   "start": 306.58,
+   "end": 317.48,
+   "text": " Exactly. It's like trying to describe a color using only black and white. You get the idea, but you're missing the actual... the essence of",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 317.76,
+   "end": 325.59,
+   "text": " it. It's a struggle to find the right English words to explain what the Lakota word actually implies.",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 326.85,
+   "end": 336.17,
+   "text": " That's a very insightful way to put it. Do you find that this struggle with nuance happens often as you progress?",
+   "speaker": "SPEAKER_00"
+  },
+  {
+   "start": 337.23,
+   "end": 348.15,
+   "text": " All the time. It's like, the more I learn, the more I realize how much the English language fails us here. You learn a word,",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 348.24,
+   "end": 357.47,
+   "text": " you think you've got it, and then you realize the translation is just a tiny little slice of the actual concept.",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 358.74,
+   "end": 367.56,
+   "text": " Speaking of learning, how do you handle the more complex phrases? I know many learners start with certain foundational expressions.",
+   "speaker": "SPEAKER_00"
+  },
+  {
+   "start": 368.03,
+   "end": 376.07,
+   "text": " Oh, man. me talk we ya say. That was one of the first things I really tried to memorize.",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 377.07,
+   "end": 377.93,
+   "text": " Mm-hmm.",
+   "speaker": "SPEAKER_00"
+  },
+  {
+   "start": 378.48,
+   "end": 389.23,
+   "text": " But here's the thing... I actually started using it, like, saying it in my head or even out loud, before I actually understood what each",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 389.38,
+   "end": 400.06,
+   "text": " individual part meant. I just knew it was a... a significant phrase. I'd hear it all the time, and I'd just repeat it. It was",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 400.17,
+   "end": 401.72,
+   "text": " like a mantra.",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 402.49,
+   "end": 406.87,
+   "text": " So you learned the phrase as a whole unit first?",
+   "speaker": "SPEAKER_00"
+  },
+  {
+   "start": 408.01,
+   "end": 418.67,
+   "text": " Yeah, exactly. It wasn't until a few months later that I sat down and actually looked at the morphology. Like, breaking down the mitakuye part",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 418.91,
+   "end": 429.43,
+   "text": " and the oyasin part. It was weird to realize that I had been using this complex grammatical structure without even knowing how the words were",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 429.65,
+   "end": 436.6,
+   "text": " built. It felt like... like I was driving a car without knowing how the engine works.",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 437.83,
+   "end": 442.69,
+   "text": " That's a great analogy. Does that happen with other phrases too?",
+   "speaker": "SPEAKER_00"
+  },
+  {
+   "start": 443.82,
+   "end": 454.5,
+   "text": " Yeah, definitely. You pick up these patterns, these little chunks of language, and you use them socially, but the actual linguistic structure... that comes much",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 454.67,
+   "end": 460.51,
+   "text": " later. It's almost like you're learning the music before you learn the notes.",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 461.21,
+   "end": 472.07,
+   "text": " That makes sense. Now, I wanted to ask about how you use the language in your daily life, specifically in digital communication. Do you use",
+   "speaker": "SPEAKER_00"
+  },
+  {
+   "start": 472.14,
+   "end": 473.74,
+   "text": " Lakota in texting?",
+   "speaker": "SPEAKER_00"
+  },
+  {
+   "start": 474.48,
+   "end": 485.46,
+   "text": " Sometimes! Mostly with my cousins. But, um, it's a bit of a mess. Because, you know, our phones... they aren't really set up for Lakota.",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 485.73,
+   "end": 493.8,
+   "text": " There's no easy way to type the special characters like the dots under the letters or the accents.",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 494.72,
+   "end": 498.29,
+   "text": " So you end up using a simplified version?",
+   "speaker": "SPEAKER_00"
+  },
+  {
+   "start": 498.92,
+   "end": 509.53,
+   "text": " Yeah. We just... we just use the standard English alphabet. So if I want to write something with a h, I'll just write an 'h'.",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 509.8,
+   "end": 520.55,
+   "text": " Or if there's a nasal vowel, I just... I don't really have a way to show it. So we just type it out as best",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 520.72,
+   "end": 527.23,
+   "text": " we can. It's not 'correct', I know, but it's the only way to communicate quickly.",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 527.65,
+   "end": 532.67,
+   "text": " Does that lack of orthographic accuracy bother you when you're texting?",
+   "speaker": "SPEAKER_00"
+  },
+  {
+   "start": 533.95,
+   "end": 544.91,
+   "text": " It bothers me a little bit, yeah. Like, I feel like I'm losing the soul of the word when I strip away the characters. It",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 545.15,
+   "end": 556.04,
+   "text": " feels... cheap? If that makes sense. But at the same time, if I spend ten minutes trying to find a way to type a specific",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 556.27,
+   "end": 562.01,
+   "text": " character, the conversation just dies. So, we compromise. We use the 'plain' version.",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 563.08,
+   "end": 566.72,
+   "text": " Right. It's a trade-off between accuracy and efficiency.",
+   "speaker": "SPEAKER_00"
+  },
+  {
+   "start": 567.85,
+   "end": 576.78,
+   "text": " Exactly. It's a constant battle. You want to respect the language, but the technology just isn't... it's not built for us.",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 577.85,
+   "end": 588.68,
+   "text": " That's a very common issue in many indigenous language revitalization efforts. I see. You mentioned earlier that you use an app. Does the app help",
+   "speaker": "SPEAKER_00"
+  },
+  {
+   "start": 588.77,
+   "end": 593.64,
+   "text": " with the spelling issues, or does it contribute to the confusion?",
+   "speaker": "SPEAKER_00"
+  },
+  {
+   "start": 594.96,
+   "end": 605.91,
+   "text": " It... um... it can go both ways. It's good for quick vocabulary, but it's not great for the... the nuance. And sometimes the spelling in",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 606.05,
+   "end": 616.9,
+   "text": " the app is different from what I see in the dictionaries. So it's like, I have three different sources telling me three different ways to",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 617.2,
+   "end": 623.28,
+   "text": " spell the same thing. It makes me feel like I'm constantly on shaky ground.",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 624.63,
+   "end": 633.47,
+   "text": " Mm-hmm. So you're essentially having to become a bit of a detective to figure out which version is most reliable?",
+   "speaker": "SPEAKER_00"
+  },
+  {
+   "start": 634.0,
+   "end": 644.77,
+   "text": " Yeah, that's exactly what it feels like. You have to cross-reference everything. If I see a word in the app, I'll go check it against",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 644.88,
+   "end": 654.61,
+   "text": " a physical dictionary if I have one, or I'll ask my auntie. I don't just take the app's word for it anymore.",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 655.1,
+   "end": 659.88,
+   "text": " That's a very disciplined approach. How long have you been studying?",
+   "speaker": "SPEAKER_00"
+  },
+  {
+   "start": 660.77,
+   "end": 671.63,
+   "text": " Um, about two years now. It's... it's a slow process. Some days I feel like I'm making progress, and other days I feel like I've",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 671.81,
+   "end": 675.26,
+   "text": " forgotten everything I learned the week before.",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 675.89,
+   "end": 686.53,
+   "text": " That sounds like a very normal part of the language learning journey. Do you have a specific goal in mind? Like, what are you hoping",
+   "speaker": "SPEAKER_00"
+  },
+  {
+   "start": 686.74,
+   "end": 688.93,
+   "text": " to achieve with your Lakota?",
+   "speaker": "SPEAKER_00"
+  },
+  {
+   "start": 690.14,
+   "end": 700.67,
+   "text": " I just want to be able to... you know, talk to my elders without needing them to translate everything into English. I want to be",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 700.81,
+   "end": 711.73,
+   "text": " able to understand the stories they tell. I want the language to be a part of my life, not just something I study for an",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 711.98,
+   "end": 717.44,
+   "text": " hour a day on my phone. I want to actually... live it.",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 717.95,
+   "end": 724.74,
+   "text": " That's a beautiful goal. It sounds like you're looking for a deeper connection through the language.",
+   "speaker": "SPEAKER_00"
+  },
+  {
+   "start": 725.81,
+   "end": 736.59,
+   "text": " Yeah. Exactly. It's more than just words. It's about... it's about identity. When I struggle with the words, it feels like I'm struggling with that",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 736.85,
+   "end": 738.84,
+   "text": " part of myself, too.",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 739.81,
+   "end": 750.15,
+   "text": " I appreciate you sharing that. It's very powerful. Um, are there any other aspects of learning that you've found particularly challenging or, uh, rewarding?",
+   "speaker": "SPEAKER_00"
+  },
+  {
+   "start": 750.74,
+   "end": 761.38,
+   "text": " Rewarding? Definitely the moments when a word just... clicks. Like, when I'm talking to my uncle and I use a word correctly, and he smiles",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 761.65,
+   "end": 769.62,
+   "text": " and responds in Lakota... that's the best feeling. It's like, 'Okay, I'm doing it. I'm actually doing it.'",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 770.89,
+   "end": 773.92,
+   "text": " Right. Those small victories are so important.",
+   "speaker": "SPEAKER_00"
+  },
+  {
+   "start": 774.93,
+   "end": 781.61,
+   "text": " They really are. They keep me going when the spelling and the pronunciation get frustrating.",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 782.39,
+   "end": 790.05,
+   "text": " Well, thank you so much for your time today. This has been incredibly helpful for our research.",
+   "speaker": "SPEAKER_00"
+  },
+  {
+   "start": 791.4,
+   "end": 794.05,
+   "text": " No problem. Glad I could help.",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 794.77,
+   "end": 797.6,
+   "text": " Thanks again. Have a good one.",
+   "speaker": "SPEAKER_00"
+  }
+ ]
+}

@@ -1,0 +1,21 @@
+{
+  "note": "Synthetic test transcript in WhisperX format. Written for software tests, not interview data.",
+  "language": "en",
+  "segments": [
+    {"start": 0.5, "end": 4.2, "text": " Thank you both for being here today.", "speaker": "SPEAKER_00"},
+    {"start": 4.2, "end": 8.9, "text": " Could you start by telling me which words you heard most as children?", "speaker": "SPEAKER_00"},
+    {"start": 9.4, "end": 15.1, "text": " Sure. At home my grandmother used Lakota words for the family, for the seasons.", "speaker": "SPEAKER_01"},
+    {"start": 15.1, "end": 21.0, "text": " She said Wakȟáŋ Tȟáŋka in prayers, and I only understood it much later.", "speaker": "SPEAKER_01"},
+    {"start": 21.5, "end": 24.0, "text": " And for you?", "speaker": "SPEAKER_00"},
+    {"start": 24.6, "end": 31.2, "text": " In my family people wrote it Wakan Tanka, without the marks, on the cards we kept.", "speaker": "SPEAKER_02"},
+    {"start": 31.2, "end": 36.0, "text": " The spelling changed a lot depending on who taught you.", "words": [
+      {"word": "The", "start": 31.2, "end": 31.4, "speaker": "SPEAKER_02"},
+      {"word": "spelling", "start": 31.4, "end": 31.9, "speaker": "SPEAKER_02"},
+      {"word": "changed", "start": 31.9, "end": 32.3, "speaker": "SPEAKER_02"}
+    ]},
+    {"start": 36.4, "end": 40.0, "text": " Did the written form matter to your teachers?", "speaker": "SPEAKER_00"},
+    {"start": 40.5, "end": 47.8, "text": " It mattered more to the teachers than to the elders, I would say.", "speaker": "SPEAKER_01"},
+    {"start": 48.0, "end": 52.0, "text": " I agree with that.", "speaker": "SPEAKER_02"},
+    {"start": 52.5, "end": 55.0, "text": " ", "speaker": "SPEAKER_00"}
+  ]
+}

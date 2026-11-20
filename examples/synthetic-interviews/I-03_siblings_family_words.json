@@ -1,0 +1,510 @@
+{
+ "note": "Synthetic interview generated for software testing. Fictional speakers and content, not research data.",
+ "language": "en",
+ "segments": [
+  {
+   "start": 1.0,
+   "end": 11.97,
+   "text": " Okay, so, um, thank you both for coming in today. Before we start, I just want to do the quick thing where I remind you",
+   "speaker": "SPEAKER_00"
+  },
+  {
+   "start": 12.05,
+   "end": 22.71,
+   "text": " that this is being recorded for the research project on Lakota linguistics, and you can stop at any time, okay? Is that still fine with",
+   "speaker": "SPEAKER_00"
+  },
+  {
+   "start": 22.79,
+   "end": 24.01,
+   "text": " you both?",
+   "speaker": "SPEAKER_00"
+  },
+  {
+   "start": 25.28,
+   "end": 28.14,
+   "text": " Yeah, yeah. That's fine. We're good.",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 29.45,
+   "end": 30.82,
+   "text": " Mm-hmm. All good.",
+   "speaker": "SPEAKER_02"
+  },
+  {
+   "start": 31.67,
+   "end": 42.26,
+   "text": " Great. So, um, I wanted to talk to you guys about how you use Lakota in your everyday lives, specifically regarding family. Like, when you're",
+   "speaker": "SPEAKER_00"
+  },
+  {
+   "start": 42.45,
+   "end": 47.29,
+   "text": " talking about your relatives, what kind of words are you using?",
+   "speaker": "SPEAKER_00"
+  },
+  {
+   "start": 48.53,
+   "end": 59.37,
+   "text": " Oh, man. We use them all the time. I mean, even when we're speaking English, we just... we'll slip them in. Like, if I'm talking",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 59.44,
+   "end": 69.14,
+   "text": " about my grandmother, I'm not gonna say 'grandma,' I'm gonna say unci. It just feels more... it feels more right, you know?",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 70.54,
+   "end": 80.13,
+   "text": " Right. It's just natural. Like, if we're talking about our grandfather, it's tunkasila. It's not even a conscious thing anymore for us.",
+   "speaker": "SPEAKER_02"
+  },
+  {
+   "start": 81.22,
+   "end": 92.08,
+   "text": " That's interesting. So, unci and tunkasila. Do you find that you use those terms even when you're talking to people who don't speak the language?",
+   "speaker": "SPEAKER_00"
+  },
+  {
+   "start": 92.84,
+   "end": 103.4,
+   "text": " Sometimes. I'll be like, 'Yeah, my unci told me this story,' and then I'll explain who she is. But it's just the way the thought",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 103.46,
+   "end": 105.39,
+   "text": " forms in my head.",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 106.8,
+   "end": 117.62,
+   "text": " And we use tiyospaye too. Like, when we talk about our whole extended family, the whole group. We don't just say 'the family,' we say",
+   "speaker": "SPEAKER_02"
+  },
+  {
+   "start": 117.69,
+   "end": 123.45,
+   "text": " tiyospaye. It carries a different weight, I think. It's more about the connection.",
+   "speaker": "SPEAKER_02"
+  },
+  {
+   "start": 124.66,
+   "end": 135.26,
+   "text": " Mm-hmm. A sense of connection. So, when you are writing these words down, like in a text or, I don't know, a caption for a",
+   "speaker": "SPEAKER_00"
+  },
+  {
+   "start": 135.32,
+   "end": 139.64,
+   "text": " photo, how do you... how do you approach the spelling?",
+   "speaker": "SPEAKER_00"
+  },
+  {
+   "start": 140.24,
+   "end": 143.69,
+   "text": " Oh, this is where we start fighting, haha.",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 144.13,
+   "end": 148.09,
+   "text": " It's not fighting! It's just... it's just being correct.",
+   "speaker": "SPEAKER_02"
+  },
+  {
+   "start": 148.72,
+   "end": 159.52,
+   "text": " It's so pedantic! Look, I just write it how it sounds. If I'm texting, I'm not gonna go hunting for a special character on my",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 159.82,
+   "end": 166.21,
+   "text": " phone. I'll just write unci. Or tunkasila. It's fast, and people know what I mean.",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 166.83,
+   "end": 177.37,
+   "text": " But it's not technically right. If you're trying to preserve the language, the marks matter. The nasalization, the tones... if you write unci, you're losing",
+   "speaker": "SPEAKER_02"
+  },
+  {
+   "start": 177.55,
+   "end": 182.81,
+   "text": " the unci part. The n is important. It's not just an 'n'.",
+   "speaker": "SPEAKER_02"
+  },
+  {
+   "start": 183.97,
+   "end": 194.62,
+   "text": " But I learned it that way! I grew up seeing it on posters at the community center, and in old books, and people just wrote",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 194.72,
+   "end": 199.67,
+   "text": " it simply. No diacritics, no nothing. It was just... plain letters.",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 200.78,
+   "end": 211.37,
+   "text": " That was probably because those posters weren't using the standard orthography. I studied the formal way in my linguistics classes in college. If you want",
+   "speaker": "SPEAKER_02"
+  },
+  {
+   "start": 211.44,
+   "end": 222.25,
+   "text": " to actually teach someone or write something that's accurate to the pronunciation, you have to use the marks. Like, tunkasila has that dot under the",
+   "speaker": "SPEAKER_02"
+  },
+  {
+   "start": 222.48,
+   "end": 225.7,
+   "text": " t, the t. It changes the sound.",
+   "speaker": "SPEAKER_02"
+  },
+  {
+   "start": 226.49,
+   "end": 237.49,
+   "text": " I know it changes the sound! I can say it! I don't need a little dot under a letter to know how to pronounce it.",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 237.77,
+   "end": 240.8,
+   "text": " I've been hearing it my whole life.",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 241.98,
+   "end": 252.13,
+   "text": " So, P1, you prefer the simplified version you saw on posters, and P2, you prefer the academic, standard orthography. Is there a middle ground?",
+   "speaker": "SPEAKER_00"
+  },
+  {
+   "start": 253.09,
+   "end": 263.93,
+   "text": " I think the middle ground is just... learning the right way from the start. If we keep writing it without the marks, the next generation",
+   "speaker": "SPEAKER_02"
+  },
+  {
+   "start": 264.2,
+   "end": 269.21,
+   "text": " won't know the difference between a regular 't' and a t.",
+   "speaker": "SPEAKER_02"
+  },
+  {
+   "start": 269.84,
+   "end": 276.29,
+   "text": " Or they'll just be able to read it! It's not that deep. It's about communication.",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 277.12,
+   "end": 283.61,
+   "text": " Let's talk about the name of the language itself. How do you two write Lakota?",
+   "speaker": "SPEAKER_00"
+  },
+  {
+   "start": 284.37,
+   "end": 293.54,
+   "text": " I always write Lakota. With the accent on the k, and the dot under the k... the h. It's the standard.",
+   "speaker": "SPEAKER_02"
+  },
+  {
+   "start": 294.46,
+   "end": 304.69,
+   "text": " I usually just write Lakota. Or sometimes Lakota with a little mark over the o, but mostly just Lakota. It's easier for my keyboard.",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 305.33,
+   "end": 312.16,
+   "text": " But Lakota without the h... it's just not the same sound. It's a different breathiness there.",
+   "speaker": "SPEAKER_02"
+  },
+  {
+   "start": 313.15,
+   "end": 323.79,
+   "text": " Right, right, I know. It's a breathy sound. I can say it. But typing it? It's like, I have to go into the symbols menu",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 324.01,
+   "end": 332.1,
+   "text": " on my phone for ten seconds just to write one word. It kills the flow of the conversation.",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 333.39,
+   "end": 342.4,
+   "text": " That makes sense for digital communication. Did this ever come up when you were doing things offline? Like, with physical objects?",
+   "speaker": "SPEAKER_00"
+  },
+  {
+   "start": 343.32,
+   "end": 351.77,
+   "text": " Actually, yeah. We had this thing happen last summer. We were going through some old boxes of family photos, right?",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 352.49,
+   "end": 354.91,
+   "text": " Oh, man. The photo incident.",
+   "speaker": "SPEAKER_02"
+  },
+  {
+   "start": 355.82,
+   "end": 366.38,
+   "text": " Yeah. We decided we wanted to make these little albums, you know? To keep things organized for the kids. So we were labeling the photos.",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 366.68,
+   "end": 374.17,
+   "text": " We had these little adhesive labels, and we were writing the names of the people in them.",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 374.86,
+   "end": 378.84,
+   "text": " And let me guess, the spelling issue came up?",
+   "speaker": "SPEAKER_00"
+  },
+  {
+   "start": 379.41,
+   "end": 390.4,
+   "text": " Exactly. I was doing the labels for the older generation. I wrote 'Unci Mary' on one, and 'Tunkasila John' on another. Just simple. No marks.",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 391.03,
+   "end": 402.0,
+   "text": " And I walked in and saw them, and I just... I couldn't help it. I started correcting them. I was like, 'No, it should be",
+   "speaker": "SPEAKER_02"
+  },
+  {
+   "start": 402.29,
+   "end": 404.94,
+   "text": " unci Mary. You're missing the nasalization.'",
+   "speaker": "SPEAKER_02"
+  },
+  {
+   "start": 405.41,
+   "end": 416.3,
+   "text": " And I was like, 'P2, it's a label on a photo! Nobody is going to grade this! It's just so we know who it is!'",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 417.49,
+   "end": 428.32,
+   "text": " But if we're making a family record, shouldn't it be a good record? If someone looks at it in fifty years, they should see the",
+   "speaker": "SPEAKER_02"
+  },
+  {
+   "start": 428.6,
+   "end": 430.99,
+   "text": " correct spelling of our language.",
+   "speaker": "SPEAKER_02"
+  },
+  {
+   "start": 432.35,
+   "end": 443.24,
+   "text": " But they won't even be able to read it if it's too complicated! If you use all these symbols, and they only learned the basic",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 443.38,
+   "end": 445.43,
+   "text": " alphabet, they'll be confused.",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 446.33,
+   "end": 450.23,
+   "text": " It sounds like a tension between preservation and accessibility.",
+   "speaker": "SPEAKER_00"
+  },
+  {
+   "start": 451.71,
+   "end": 459.2,
+   "text": " I wouldn't call it tension. I'd call it... respect. Respect for the way the words actually sound.",
+   "speaker": "SPEAKER_02"
+  },
+  {
+   "start": 459.89,
+   "end": 470.44,
+   "text": " And I think it's respect for the way the language actually lives in our mouths. It's not a museum piece. It's alive. And alive things",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 470.69,
+   "end": 472.42,
+   "text": " are sometimes messy.",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 473.23,
+   "end": 484.22,
+   "text": " That's a really powerful way to put it. So, when you're learning, say, new words... do you find it harder to learn the pronunciation or",
+   "speaker": "SPEAKER_00"
+  },
+  {
+   "start": 484.45,
+   "end": 485.66,
+   "text": " the spelling?",
+   "speaker": "SPEAKER_00"
+  },
+  {
+   "start": 487.04,
+   "end": 497.92,
+   "text": " For me, the spelling is the foundation. If I know how to spell it, the pronunciation follows. Because the orthography is designed to tell you",
+   "speaker": "SPEAKER_02"
+  },
+  {
+   "start": 498.07,
+   "end": 500.27,
+   "text": " exactly how to say it.",
+   "speaker": "SPEAKER_02"
+  },
+  {
+   "start": 501.36,
+   "end": 512.11,
+   "text": " See, I'm the opposite. I have to hear it first. I'll hear my auntie say a word, and I'll mimic her. I'll get the sound",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 512.28,
+   "end": 521.77,
+   "text": " down, and then I'll try to figure out how to write it. The writing part always feels like an afterthought to me.",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 522.93,
+   "end": 528.65,
+   "text": " Mm-hmm. So, P1, it's more auditory, and P2, it's more visual and structural.",
+   "speaker": "SPEAKER_00"
+  },
+  {
+   "start": 529.13,
+   "end": 529.9,
+   "text": " Exactly.",
+   "speaker": "SPEAKER_02"
+  },
+  {
+   "start": 530.5,
+   "end": 532.55,
+   "text": " Yeah. I'm a listener.",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 533.41,
+   "end": 541.47,
+   "text": " When you're talking about tiyospaye, for example, do you feel like the spelling changes how you perceive the meaning?",
+   "speaker": "SPEAKER_00"
+  },
+  {
+   "start": 542.66,
+   "end": 553.2,
+   "text": " I think so. When I see it written correctly, with the 'y' and the proper vowels, it looks... solid. It looks like a real, formal",
+   "speaker": "SPEAKER_02"
+  },
+  {
+   "start": 553.37,
+   "end": 556.43,
+   "text": " concept. It gives the word its dignity.",
+   "speaker": "SPEAKER_02"
+  },
+  {
+   "start": 557.49,
+   "end": 568.28,
+   "text": " I don't know. To me, thiyospaye... even if I just write it quickly, the meaning is still there. The feeling of the family is in",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 568.55,
+   "end": 573.9,
+   "text": " the sound of the word, not the little marks on the paper.",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 574.76,
+   "end": 582.08,
+   "text": " Do you both use Lakota with your children, or is it something you're still working on incorporating?",
+   "speaker": "SPEAKER_00"
+  },
+  {
+   "start": 582.83,
+   "end": 593.54,
+   "text": " I try. I'm very strict with them. If I'm teaching them the words, I make sure they understand the sounds. I don't want them to",
+   "speaker": "SPEAKER_02"
+  },
+  {
+   "start": 593.82,
+   "end": 597.35,
+   "text": " have the 'simplified' version I grew up with.",
+   "speaker": "SPEAKER_02"
+  },
+  {
+   "start": 598.05,
+   "end": 608.58,
+   "text": " I'm more casual. I'll use it when it feels natural. If they understand what I'm saying, I'm happy. I don't want them to feel like",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 608.8,
+   "end": 614.35,
+   "text": " they're in a classroom every time we're talking about unci or tunkasila.",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 614.97,
+   "end": 620.33,
+   "text": " It sounds like you both have very different philosophies of language Revitalization.",
+   "speaker": "SPEAKER_00"
+  },
+  {
+   "start": 621.02,
+   "end": 625.29,
+   "text": " Maybe. But we both want the language to survive.",
+   "speaker": "SPEAKER_02"
+  },
+  {
+   "start": 626.37,
+   "end": 630.52,
+   "text": " Yeah. We're just taking different paths to get there.",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 631.16,
+   "end": 641.85,
+   "text": " That's a great place to wrap up. I have enough for today. Thank you both so much for your time and for being so open",
+   "speaker": "SPEAKER_00"
+  },
+  {
+   "start": 641.99,
+   "end": 643.03,
+   "text": " about this.",
+   "speaker": "SPEAKER_00"
+  },
+  {
+   "start": 643.5,
+   "end": 647.43,
+   "text": " No problem at all. Thanks for having us.",
+   "speaker": "SPEAKER_01"
+  },
+  {
+   "start": 648.08,
+   "end": 649.24,
+   "text": " Thank you.",
+   "speaker": "SPEAKER_02"
+  }
+ ]
+}

@@ -1,0 +1,24 @@
+# user data
+projects/
+data/
+
+# python
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# frontend
+frontend/node_modules/
+# frontend/dist is shipped, so users need no Node.js
+
+
+# os
+.DS_Store
+Thumbs.db
+
+# generated launcher on macOS and Linux
+Start Interview Explorer.command
+
+# release zips (tools/make_release.py)
+release/
